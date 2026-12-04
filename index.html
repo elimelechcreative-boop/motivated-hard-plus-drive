@@ -1,0 +1,1012 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motivated Hard+ Drive — Landing Page Redesign</title>
+<meta name="description" content="A landing page redesign for Motivated Hard+ Drive: desktop and mobile, built on Motivated's brand language.">
+<meta property="og:title" content="Motivated Hard+ Drive — Landing Page Redesign">
+<meta property="og:description" content="Desktop and mobile landing page redesign, built on Motivated's brand language.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FFF88D">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:'Modern Gothic';src:url(a/c12ca1a72b4e0339301be36c0ab81b68.woff2) format('woff2');font-weight:300}
+@font-face{font-family:'Modern Gothic';src:url(a/bf24cc0f51d2efaef7fb2cc74c9bad46.woff2) format('woff2');font-weight:400}
+@font-face{font-family:'Modern Gothic';src:url(a/22053055b56f76045480be8bca7b3a78.woff2) format('woff2');font-weight:500 600}
+@font-face{font-family:'Modern Gothic';src:url(a/02b2f44e5bfd9fd5a3095751b9b07715.woff2) format('woff2');font-weight:700}
+html{scroll-behavior:smooth}
+html,body{margin:0;padding:0;background:#FFFFFF;-webkit-text-size-adjust:100%}
+a{color:inherit}
+.desk{width:1440px;margin:0 auto}
+.mob{width:390px;margin:0 auto;display:none}
+
+
+
+
+
+
+a:hover{opacity:.85}
+
+
+
+
+
+
+
+a:hover{opacity:.85}
+@keyframes qIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.6)}70%{transform:scale(1.08)}100%{opacity:1;transform:scale(1)}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-14px) rotate(calc(var(--r) + 6deg))}}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+.qs-qin{animation:qIn .5s cubic-bezier(.2,.7,.2,1) both}
+.qs-pop{animation:pop .45s cubic-bezier(.2,.7,.2,1) both}
+.qs-float{animation:float 6s ease-in-out infinite}
+.qs-opt{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease,background .2s ease}
+.qs-opt:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(30,30,28,.08);border-color:#1E1E1C}
+.qs-opt:active{transform:scale(.98)}
+.qs-cta:hover .qs-arr{animation:nudge .6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.qs-qin,.qs-pop,.qs-float,.qs-cta:hover .qs-arr{animation:none}.qs-opt{transition:none}}
+
+
+
+
+
+
+
+
+@keyframes cardIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+.op-prod.pre{opacity:0;transform:translateY(24px)}
+.op-tile{transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s ease}
+.op-card:hover .op-tile{box-shadow:0 10px 24px rgba(30,30,28,.05)}
+.op-prod{transition:filter .35s ease,opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.op-card:hover .op-prod{filter:drop-shadow(0 12px 14px rgba(30,30,28,.10))}
+.op-card{display:flex;flex-direction:column}
+.op-tile{flex:1;display:flex;flex-direction:column}
+.op-tile .op-choose{margin-top:auto !important}
+.op-tile .op-desc{margin-bottom:14px}
+.op-choose{transition:background .2s ease,transform .2s ease}
+.op-choose:hover{background:#404047}.op-choose:active{transform:scale(.98)}
+.op-choose:hover .op-arr{animation:nudge .6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.op-prod.pre{opacity:1;transform:none}.op-choose:hover .op-arr{animation:none}.op-tile,.op-prod,.op-choose{transition:none}}
+
+
+
+
+
+
+
+
+@keyframes rowIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+.ov-row{transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1),background .3s ease}
+.ov-row.pre{opacity:0;transform:translateY(18px)}
+.ov-row:hover{background:rgba(255,255,255,.7)}
+.ov-row .ov-chk{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.ov-row:hover .ov-chk{transform:scale(1.12)}
+.ov-bob{animation:bob 6s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-12px) rotate(5deg)}}
+@keyframes flb{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.ov-fl0{animation:flb 6s ease-in-out infinite}
+.ov-fl1{animation:fl 5s ease-in-out infinite}
+.ov-fl2{animation:fl 6.5s ease-in-out -1.5s infinite reverse}
+.ov-fl3{animation:fl 4.4s ease-in-out -.8s infinite}
+.ov-cta{transition:background .2s ease,transform .2s ease}
+.ov-cta:hover{background:#404047}.ov-cta:active{transform:scale(.98)}
+.ov-cta:hover .ov-arr{animation:nudge .6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.ov-fl0,.ov-fl1,.ov-fl2,.ov-fl3,.ov-bob,.ov-cta:hover .ov-arr{animation:none}}
+
+
+
+
+
+
+
+@keyframes quoteIn{from{opacity:0;transform:translateY(12px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+.nw-quote{animation:quoteIn .7s cubic-bezier(.2,.7,.2,1) both}
+.nw-dot{transition:width .4s cubic-bezier(.2,.7,.2,1),background .3s ease;cursor:pointer;border:0;padding:0}
+@keyframes marquee{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+.nw-track{display:flex;width:max-content;animation:marquee 40s linear infinite;will-change:transform}
+.nw-strip:hover .nw-track{animation-play-state:paused}
+.nw-set{display:flex;flex-shrink:0;align-items:center;gap:120px;padding:32px 120px 32px 0}
+.nw-logo{flex-shrink:0;height:40px;width:auto;transition:filter .3s ease}
+.nw-logo:hover{filter:brightness(.55)}
+@media (prefers-reduced-motion:reduce){.nw-quote,.nw-track{animation:none}}
+
+
+
+
+
+
+
+
+.sr-it{transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.sr-it.sr-pre{opacity:0;transform:translateY(28px)}
+.sr-vid{position:relative;overflow:hidden;border-radius:20px;background:#1E1E1C;cursor:pointer}
+.sr-vid .sr-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.sr-vid:hover .sr-poster{transform:scale(1.04)}
+.sr-vid .sr-play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(255,255,255,.22);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;transition:transform .4s cubic-bezier(.34,1.56,.64,1),background .3s ease}
+.sr-vid:hover .sr-play{transform:scale(1.12);background:rgba(255,255,255,.34)}
+.sr-vid .sr-prev{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s ease;pointer-events:none}
+.sr-vid .sr-prev.on{opacity:1}
+.sr-vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#1E1E1C}
+.sr-nav{width:44px;height:44px;border-radius:50%;border:1px solid #C6C6C5;background:#FFFFFF;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;transition:background .2s ease,border-color .2s ease,transform .2s ease}
+.sr-nav:hover{background:#FFF88D;border-color:#FFF88D}.sr-nav:active{transform:scale(.94)}
+.sr-rev{border-radius:20px;background:#F7F7F7;padding:20px;box-sizing:border-box;display:flex;flex-direction:column}
+.sr-st{transition:transform .5s cubic-bezier(.34,1.56,.64,1),opacity .3s ease}
+.sr-pre .sr-st{transform:scale(.3);opacity:0}
+@media (prefers-reduced-motion:reduce){.sr-it,.sr-st,.sr-vid .sr-poster,.sr-vid .sr-play{transition:none}}
+
+
+
+
+
+
+
+
+@keyframes left{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@keyframes right{from{transform:translate3d(-50%,0,0)}to{transform:translate3d(0,0,0)}}
+.tp-row{display:flex;width:max-content;will-change:transform}
+@keyframes tpLeft{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+@keyframes tpRight{from{transform:translate3d(-50%,0,0)}to{transform:translate3d(0,0,0)}}
+.tp-row.l{animation:tpLeft 160s linear infinite}
+.tp-row.r{animation:tpRight 180s linear infinite}
+.belt:hover .tp-row{animation-play-state:paused}
+.tp-nav{width:44px;height:44px;border-radius:50%;border:1px solid #C6C6C5;background:#FFFFFF;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;transition:background .2s ease,border-color .2s ease,transform .2s ease,opacity .2s ease}
+.tp-nav:hover{background:#FFF88D;border-color:#FFF88D}.tp-nav:active{transform:scale(.94)}
+.tp-nav.off{opacity:.35;cursor:default;background:#FFFFFF;border-color:#C6C6C5}
+.tp-set{display:flex;gap:20px;padding-right:20px;flex-shrink:0}
+.tp-rev{width:380px;height:220px;flex:none;border-radius:20px;background:#F7F7F7;padding:22px;box-sizing:border-box;display:flex;flex-direction:column;transition:background .3s ease}
+.tp-rev:hover{background:#FFFFFF;box-shadow:inset 0 0 0 1px #E6E6E6}
+.tp-st{display:block}
+.tp-rev:hover .tp-st{animation:tpPop .5s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes tpPop{0%{transform:scale(1)}40%{transform:scale(1.22)}100%{transform:scale(1)}}
+.tp-big{display:inline-block;transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
+@media (prefers-reduced-motion:reduce){.tp-row{animation:none !important}.tp-rev:hover .tp-st{animation:none}}
+
+
+
+
+
+
+
+
+.hw-track{display:flex;gap:16px;width:max-content;transition:transform .9s cubic-bezier(.65,0,.25,1);will-change:transform}
+.hw-card{position:relative;width:760px;height:440px;flex:none;border-radius:20px;overflow:hidden;cursor:pointer;background:#E6E6E6}
+.hw-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.hw-card.act img{transform:scale(1)}
+.hw-card .hw-veil{position:absolute;inset:0;background:rgba(255,255,255,.55);transition:opacity .7s ease}
+.hw-card.act .hw-veil{opacity:0}
+.hw-card .hw-txt{position:absolute;left:28px;bottom:26px;right:28px;color:#FFFFFF;transform:translateY(12px);opacity:.75;transition:transform .8s cubic-bezier(.2,.7,.2,1) .15s,opacity .6s ease .15s}
+.hw-card.act .hw-txt{transform:none;opacity:1}
+.hw-tabs{position:relative;display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:#F0F0F0}
+.hw-tab{position:relative;z-index:1;height:36px;padding:0 18px;border:0;border-radius:999px;background:transparent;font:inherit;font-size:13px;color:#494947;cursor:pointer;transition:color .4s ease;overflow:hidden}
+.hw-tab.act{color:#FFFFFF}
+.hw-ind{position:absolute;z-index:0;top:4px;height:36px;border-radius:999px;background:#1E1E1C;transition:left .55s cubic-bezier(.65,0,.25,1),width .55s cubic-bezier(.65,0,.25,1);overflow:hidden}
+.hw-ind i{position:absolute;left:0;top:0;bottom:0;width:0;background:rgba(255,248,141,.22)}
+.hw-ind i.run{animation:fillbar 5s linear forwards}
+@keyframes fillbar{to{width:100%}}
+.hw-cta{transition:background .2s ease,transform .2s ease}
+.hw-cta:hover{background:#404047}.hw-cta:active{transform:scale(.98)}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+.hw-cta:hover .hw-arr{animation:nudge .6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.hw-track,.hw-card img,.hw-card .hw-veil,.hw-card .hw-txt,.hw-ind,.hw-tab{transition:none}.hw-ind i.run,.hw-cta:hover .hw-arr{animation:none}}
+
+
+
+
+
+
+
+
+.wk-col{position:relative;padding-top:28px;transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.wk-col.wk-pre{opacity:0;transform:translateY(24px)}
+.wk-col .wk-line{position:absolute;left:0;top:0;right:0;height:1px;background:#E6E6E6}
+.wk-col .wk-line i{position:absolute;left:0;top:-1px;height:3px;width:0;background:#1E1E1C;border-radius:3px;transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.wk-col:not(.wk-pre) .wk-line i{width:48px}
+.wk-col:hover .wk-line i{width:100%}
+.wk-cta{transition:background .2s ease,transform .2s ease}
+.wk-cta:hover{background:#404047}.wk-cta:active{transform:scale(.98)}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+.wk-cta:hover .wk-arr{animation:nudge .6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.wk-col,.wk-col .wk-line i,.wk-cta{transition:none}.wk-cta:hover .wk-arr{animation:none}}
+
+
+
+
+
+
+
+
+
+.mb{width:390px;font-family:'Modern Gothic',system-ui,sans-serif;font-weight:400;color:#1E1E1C;background:#FFFFFF;overflow:hidden}
+.mb a{color:inherit}
+.mb-tag{display:inline-block;font-size:12px;background:#FFF88D;padding:5px 12px;border-radius:999px}
+.mb-h2{margin:14px 0 0;font-weight:300;font-size:32px;line-height:1.08;letter-spacing:-0.03em}
+.mb-btn{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;border-radius:999px;background:#1E1E1C;color:#FFFFFF !important;text-decoration:none;font-size:16px;transition:background .2s ease,transform .2s ease}
+.mb-btn:active{transform:scale(.98);background:#404047}
+.mb-fine{font-size:12px;line-height:1.5;color:#757573}
+.mb-sec{padding:56px 20px 0}
+.mb-rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 4px;margin:0 -20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.mb-rail::-webkit-scrollbar{display:none}
+.mb-rail > *{scroll-snap-align:start;flex:none}
+.mb-stars{display:flex;gap:2px}
+.mb-chip{height:52px;border-radius:999px;border:1px solid #E6E6E6;background:#FFFFFF;display:flex;align-items:center;justify-content:space-between;padding:0 8px 0 20px;font-size:15px;cursor:pointer;transition:background .3s ease,color .3s ease,border-color .3s ease}
+.mb-chip .ck{width:26px;height:26px;border-radius:50%;border:1px solid #C6C6C5;display:flex;align-items:center;justify-content:center;transition:background .3s ease,border-color .3s ease}
+.mb-chip .ck svg{opacity:0;transform:scale(.4);transition:opacity .25s ease,transform .35s cubic-bezier(.34,1.56,.64,1)}
+.mb-chip.sel{background:#1E1E1C;color:#FFFFFF;border-color:#1E1E1C}
+.mb-chip.sel .ck{background:#FFF88D;border-color:#FFF88D}
+.mb-chip.sel .ck svg{opacity:1;transform:none}
+@keyframes mbFloat{0%,100%{transform:translateY(0) rotate(-6deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+.mb-float{animation:mbFloat 6s ease-in-out infinite}
+@keyframes mbMarquee{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+.mb-logos{display:flex;width:max-content;animation:mbMarquee 30s linear infinite}
+.mb-logos img{height:24px;width:auto;margin-right:48px;flex:none}
+.mb-dot{height:6px;border-radius:999px;border:0;padding:0;cursor:pointer;transition:width .4s cubic-bezier(.2,.7,.2,1),background .3s ease}
+@keyframes mbQin{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.mb-qin{animation:mbQin .5s cubic-bezier(.2,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){.mb-float,.mb-logos,.mb-qin{animation:none}}
+
+
+</style>
+</head>
+<body>
+<div class="desk">
+<div data-dc="Hero" style="position:relative;margin-top:0px"></div>
+<div data-dc="Questions" style="position:relative;margin-top:0px"></div>
+<div data-dc="Options" style="position:relative;margin-top:0px"></div>
+<div data-dc="Overview" style="position:relative;margin-top:0px"></div>
+<div data-dc="News" style="position:relative;margin-top:0px"></div>
+<div data-dc="Stories" style="position:relative;margin-top:0px"></div>
+<div data-dc="Trust" style="position:relative;margin-top:0px"></div>
+<div data-dc="Steps" style="position:relative;margin-top:0px"></div>
+<div data-dc="Works" style="position:relative;margin-top:0px"></div>
+</div>
+<div class="mob"><div data-dc="Mobile"></div></div>
+<script>
+// A small stand-in for the design canvas runtime: renders each section's template, binds its events and refs, and patches the DOM on setState.
+var DC={};
+class DCLogic{constructor(p){this.props=p||{};this.state={};}setState(o){Object.assign(this.state,typeof o==='function'?o(this.state):o);this.__u&&this.__u();}forceUpdate(){this.__u&&this.__u();}}
+function dcLook(p,s){return p.trim().split('.').reduce(function(o,k){return o==null?undefined:o[k];},s);}
+function dcEsc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function dcClose(s,tag,from){var d=1,re=new RegExp('<'+tag+'\\b|</'+tag+'>','g');re.lastIndex=from;var m;while((m=re.exec(s))){if(m[0][1]==='/'){if(--d===0)return m.index;}else d++;}throw 'unbalanced '+tag;}
+function dcRender(s,scope,reg){
+ var o='',i=0,re=/<(sc-for|sc-if)\b([^>]*)>/g,m;
+ while((m=re.exec(s))){o+=dcHoles(s.slice(i,m.index),scope,reg);
+  var tag=m[1],at=m[2],st=m.index+m[0].length,cl=dcClose(s,tag,st),inner=s.slice(st,cl);
+  if(tag==='sc-for'){var list=dcLook(at.match(/list="\{\{([^}]*)\}\}"/)[1],scope)||[],as=at.match(/as="([^"]*)"/)[1];
+   list.forEach(function(it,ix){var sc=Object.assign({},scope);sc[as]=it;sc.$index=ix;o+=dcRender(inner,sc,reg);});}
+  else{if(dcLook(at.match(/value="\{\{([^}]*)\}\}"/)[1],scope))o+=dcRender(inner,scope,reg);}
+  i=cl+tag.length+3;re.lastIndex=i;}
+ return o+dcHoles(s.slice(i),scope,reg);}
+function dcHoles(s,scope,reg){
+ s=s.replace(/\s(on[A-Z]\w*)="\{\{([^}]*)\}\}"/g,function(_,ev,p){var f=dcLook(p,scope);if(typeof f!=='function')return '';reg.ev.push([ev.slice(2).toLowerCase(),f]);return ' data-ev'+(reg.ev.length-1)+'="1"';});
+ s=s.replace(/\sref="\{\{([^}]*)\}\}"/g,function(_,p){var f=dcLook(p,scope);if(typeof f!=='function')return '';reg.ref.push(f);return ' data-ref="'+(reg.ref.length-1)+'"';});
+ return s.replace(/\{\{([^}]*)\}\}/g,function(_,p){var v=dcLook(p,scope);return v==null||typeof v==='function'||typeof v==='boolean'?'':dcEsc(v);});}
+var DC_KEEP=/(^|-)pre$|^on$/;
+function dcMorph(a,b){
+ if(a.nodeType!==b.nodeType||a.nodeName!==b.nodeName){a.replaceWith(b);return;}
+ if(a.nodeType===3){if(a.nodeValue!==b.nodeValue)a.nodeValue=b.nodeValue;return;}
+ if(a.nodeType!==1)return;
+ // entrance views replay their animation when their content changes
+ if(/(qs|mb)-qin/.test(a.getAttribute('class')||'')&&a.textContent!==b.textContent){a.replaceWith(b);return;}
+ for(var i=a.attributes.length-1;i>=0;i--){var n=a.attributes[i].name;if(!b.hasAttribute(n)&&!/^data-ev|^data-ref/.test(n))a.removeAttribute(n);}
+ for(var j=0;j<b.attributes.length;j++){var at=b.attributes[j];
+  if(at.name==='class'){var keep=(a.getAttribute('class')||'').split(/\s+/).filter(function(c){return DC_KEEP.test(c)&&(' '+at.value+' ').indexOf(' '+c+' ')<0;});var v=at.value+(keep.length?' '+keep.join(' '):'');if(a.getAttribute('class')!==v)a.setAttribute('class',v);}
+  else if(/^data-ev|^data-ref/.test(at.name)){a.setAttribute(at.name,at.value);}
+  else if(a.getAttribute(at.name)!==at.value)a.setAttribute(at.name,at.value);}
+ var ac=Array.from(a.childNodes),bc=Array.from(b.childNodes);
+ for(var k=0;k<bc.length;k++){if(k<ac.length)dcMorph(ac[k],bc[k]);else a.appendChild(bc[k]);}
+ for(var r=bc.length;r<ac.length;r++)ac[r].remove();}
+function dcMount(host,def){
+ var inst=new def.C({}),first=true;
+ function draw(){
+  var reg={ev:[],ref:[]},html=dcRender(def.tpl,inst.renderVals(),reg);
+  var t=document.createElement('template');t.innerHTML=html;
+  // clear stale bindings so morphing keeps only this render's handlers
+  host.querySelectorAll('*').forEach(function(el){if(el.__h)el.__h={};});
+  if(first){host.innerHTML='';host.appendChild(t.content);}else{var tmp=document.createElement('div');tmp.appendChild(t.content);var a=Array.from(host.childNodes),b=Array.from(tmp.childNodes);for(var i=0;i<b.length;i++){if(i<a.length)dcMorph(a[i],b[i]);else host.appendChild(b[i]);}for(var r=b.length;r<a.length;r++)a[r].remove();}
+  reg.ev.forEach(function(e,i){host.querySelectorAll('[data-ev'+i+']').forEach(function(el){el.__h=el.__h||{};el.__b=el.__b||{};el.__h[e[0]]=e[1];if(!el.__b[e[0]]){el.__b[e[0]]=1;el.addEventListener(e[0],function(ev){var f=el.__h&&el.__h[e[0]];if(f)f(ev);},e[0]==='wheel'?{passive:true}:false);}el.removeAttribute('data-ev'+i);});});
+  host.querySelectorAll('[data-ref]').forEach(function(el){var f=reg.ref[+el.getAttribute('data-ref')];el.removeAttribute('data-ref');if(f)f(el);});
+ }
+ inst.__u=function(){if(inst.__q)return;inst.__q=1;Promise.resolve().then(function(){inst.__q=0;draw();inst.componentDidUpdate&&inst.componentDidUpdate();});};
+ draw();first=false;
+ inst.componentDidMount&&inst.componentDidMount();
+ return inst;}
+function boot(){
+ var mounted={};
+ function fit(){var w=window.innerWidth,d=document.querySelector('.desk'),m=document.querySelector('.mob');
+  if(w>=900){d.style.display='block';m.style.display='none';d.style.zoom=Math.min(1,w/1440);if(!mounted.desk){mounted.desk=1;d.querySelectorAll('[data-dc]').forEach(function(h){dcMount(h,DC[h.getAttribute('data-dc')]);});}}
+  else{d.style.display='none';m.style.display='block';m.style.zoom=w/390;if(!mounted.mob){mounted.mob=1;m.querySelectorAll('[data-dc]').forEach(function(h){dcMount(h,DC[h.getAttribute('data-dc')]);});}}}
+ fit();window.addEventListener('resize',fit);}
+
+DC["Hero"]={tpl:"<div style=\"width:1440px;height:861px;box-sizing:border-box;font-family:'Modern Gothic',system-ui,sans-serif;font-weight:400;color:#1E1E1C;background:#FFFFFF;display:flex;flex-direction:column\">\n\n\n<div style=\"flex: none; height: 52px; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); align-items: center; padding: 0 32px; box-sizing: border-box; background-color: transparent; background-image: none\">\n<div style=\"font-weight:700;font-style:italic;font-size:24px;letter-spacing:-0.04em\">motivated.</div>\n<div style=\"text-align:center;font-size:14px\">Free online assessment · Free 2-day discreet delivery</div>\n<div style=\"display:flex;justify-content:flex-end\"><a href=\"#\" style=\"text-decoration:none;font-size:13px;padding:6px 16px;border:1px solid #1E1E1C;border-radius:999px\">Sign in</a></div>\n</div><div onMouseMove=\"{{onMove}}\" onMouseLeave=\"{{onLeave}}\" style=\"flex:1;margin:16px;border-radius:40px;background:linear-gradient(180deg,#F7F7F7 0%,#F7F7F7 38%,#E4EFF9 72%,#C9E2F7 100%);display:flex;flex-direction:column;align-items:center;padding-top:72px;box-sizing:border-box;overflow:hidden\">\n<span style=\"font-size:13px;background:#FFF88D;padding:6px 14px;border-radius:999px\">Motivated Hard+® Drive</span>\n<h1 style=\"margin: 24px 0 0; text-align: start; font-weight: 300; font-size: 56px; line-height: 1.04; letter-spacing: -0.03em\">Powerful 4-in-1 chew<br>for your best sex ever.</h1>\n<p style=\"margin:16px 0 0;max-width:540px;text-align:center;font-weight:300;font-size:20px;line-height:1.3;color:#757573\">Get hard in about 15 minutes, last longer, and target arousal and desire in the brain.</p>\n\n<div style=\"display:flex;align-items:center;gap:8px;margin-top:16px;font-size:13px\">\n\n\n\n</div>\n<div style=\"position:relative;margin-top:36px;width:300px;height:220px\">\n<div ref=\"{{shadowRef}}\" style=\"position:absolute;left:50%;bottom:6px;width:180px;height:22px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,rgba(30,30,28,0.22),rgba(30,30,28,0))\"></div>\n<img ref=\"{{pillRef}}\" src=\"a/1b03a25a5aa3b90eff449d9aec1f16b4.png\" alt=\"Motivated Hard+ Drive chew\" style=\"position:absolute;left:50%;top:0;width:190px;transform:translateX(-50%)\">\n</div><b style=\"font-weight: 500; font-size: 13px\">Excellent</b><span style=\"display:flex;gap:2px\"><sc-for list=\"{{stars}}\" as=\"s\" hint-placeholder-count=\"5\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect width=\"24\" height=\"24\" fill=\"#00B67A\"></rect><path d=\"M12 4l2.4 5.2 5.6.5-4.2 3.8 1.3 5.5L12 16.2 6.9 19l1.3-5.5L4 9.7l5.6-.5z\" fill=\"#fff\"></path></svg></sc-for></span><span style=\"color: #757573; font-size: 13px\">Rated 4.9/5 based on 14K+ reviews</span><a href=\"#start\" style=\"margin-top:32px;display:flex;align-items:center;height:48px;padding:0 36px;border-radius:999px;background:#1E1E1C;color:#FFFFFF;text-decoration:none;font-size:16px\">Get started</a>\n</div>\n\n\n\n\n</div>",C:(function(DCLogic){
+class Component extends DCLogic {
+  constructor(p){
+    super(p);
+    this.t = {x:0,y:0}; this.c = {x:0,y:0};
+    this.pillRef = (el)=>{ this.pill = el; };
+    this.shadowRef = (el)=>{ this.shadow = el; };
+    // magnetic pull: the pill leans softly toward the pointer, capped at 26px
+    this.onMove = (e)=>{
+      if(!this.pill) return;
+      const r = this.pill.getBoundingClientRect();
+      const dx = e.clientX - (r.left + r.width/2), dy = e.clientY - (r.top + r.height/2);
+      const d = Math.hypot(dx,dy), reach = 520;
+      const k = Math.max(0, 1 - d/reach);
+      const s = 0.12 * (0.35 + 0.65*k);
+      const cap = 26;
+      this.t.x = Math.max(-cap, Math.min(cap, dx*s));
+      this.t.y = Math.max(-cap, Math.min(cap, dy*s));
+    };
+    this.onLeave = ()=>{ this.t.x = 0; this.t.y = 0; };
+  }
+  componentDidMount(){
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const tick = ()=>{
+      const ease = 0.08;
+      this.c.x += (this.t.x - this.c.x)*ease;
+      this.c.y += (this.t.y - this.c.y)*ease;
+      if(this.pill && !reduce){
+        this.pill.style.transform = 'translate(calc(-50% + '+this.c.x.toFixed(2)+'px),'+this.c.y.toFixed(2)+'px) rotate('+(this.c.x*0.25).toFixed(2)+'deg)';
+      }
+      if(this.shadow && !reduce){
+        const sc = 1 - Math.max(-0.12, Math.min(0.12, -this.c.y/200));
+        this.shadow.style.transform = 'translateX(calc(-50% + '+(this.c.x*0.5).toFixed(2)+'px)) scale('+sc.toFixed(3)+')';
+      }
+      this.raf = requestAnimationFrame(tick);
+    };
+    this.raf = requestAnimationFrame(tick);
+  }
+  componentWillUnmount(){ cancelAnimationFrame(this.raf); }
+  renderVals() { return { stars: [1,2,3,4,5], onMove: this.onMove, onLeave: this.onLeave, pillRef: this.pillRef, shadowRef: this.shadowRef }; }
+}
+
+return Component;})(DCLogic)};
+DC["Questions"]={tpl:"<div id=\"start\" style=\"width:1440px;height:720px;box-sizing:border-box;padding:0;font-family:'Modern Gothic',system-ui,sans-serif;font-weight:400;color:#1E1E1C;background:#FFFFFF\">\n<div onMouseMove=\"{{onMove}}\" onMouseLeave=\"{{onLeave}}\" style=\"position:relative;height:100%;background:#FFFFFF;overflow:hidden;display:flex;flex-direction:column;align-items:center;padding-top:80px;box-sizing:border-box\">\n\n\n<div ref=\"{{p0}}\" aria-hidden=\"true\" style=\"position:absolute;left:150px;top:170px;width:120px;will-change:transform\"><img class=\"qs-float\" src=\"a/1b03a25a5aa3b90eff449d9aec1f16b4.png\" alt=\"\" style=\"--r:-14deg;display:block;width:100%;opacity:.9\"></div>\n<div ref=\"{{p1}}\" aria-hidden=\"true\" style=\"position:absolute;right:170px;bottom:120px;width:96px;will-change:transform\"><img class=\"qs-float\" src=\"a/165e91a67057a9c1d70854b7defdd421.png\" alt=\"\" style=\"--r:18deg;display:block;width:100%;opacity:.75;filter:blur(1.5px);animation-duration:7.5s;animation-delay:-2s\"></div>\n<div ref=\"{{p2}}\" aria-hidden=\"true\" style=\"position:absolute;right:250px;top:110px;width:54px;will-change:transform\"><img class=\"qs-float\" src=\"a/165e91a67057a9c1d70854b7defdd421.png\" alt=\"\" style=\"--r:-30deg;display:block;width:100%;opacity:.55;filter:blur(3px);animation-duration:9s;animation-delay:-4s\"></div>\n\n<span style=\"position:relative;font-size:13px;background:#FFF88D;padding:6px 14px;border-radius:999px\">Free online assessment</span>\n\n\n<div style=\"position:relative;display:flex;align-items:center;gap:16px;margin-top:24px;width:480px\">\n<div style=\"flex:1;display:flex;gap:6px\">\n<sc-for list=\"{{segs}}\" as=\"s\" hint-placeholder-count=\"3\">\n<div style=\"flex:1;height:6px;border-radius:999px;background:#E6E6E6;overflow:hidden\"><div style=\"{{s.fill}}\"></div></div>\n</sc-for>\n</div>\n<span style=\"flex:none;font-size:13px;color:#757573\">{{counter}}</span>\n</div>\n\n\n<div style=\"position:relative;display:flex;gap:8px;min-height:30px;margin-top:20px\">\n<sc-for list=\"{{chips}}\" as=\"c\" hint-placeholder-count=\"0\">\n<span class=\"qs-pop\" style=\"display:flex;align-items:center;gap:6px;height:30px;padding:0 12px 0 6px;border-radius:999px;background:#F7F7F7;font-size:13px\"><span style=\"width:18px;height:18px;border-radius:999px;background:#FFF88D;display:flex;align-items:center;justify-content:center\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#1E1E1C\" stroke-width=\"3.5\" aria-hidden=\"true\"><path d=\"M5 12l5 5 9-10\"></path></svg></span>{{c}}</span>\n</sc-for>\n</div>\n\n\n<sc-for list=\"{{views}}\" as=\"v\" hint-placeholder-count=\"1\">\n<sc-if value=\"{{v.show}}\" hint-placeholder-val=\"{{ true }}\">\n<div class=\"qs-qin\" style=\"position:relative;display:flex;flex-direction:column;align-items:center\">\n<h2 style=\"margin:20px 0 0;max-width:560px;text-align:center;font-weight:300;font-size:40px;line-height:1.1;letter-spacing:-0.02em\">{{v.title}}</h2>\n<div style=\"display:flex;flex-direction:column;gap:10px;width:440px;margin-top:32px\">\n<sc-for list=\"{{v.answers}}\" as=\"a\" hint-placeholder-count=\"3\">\n<sc-if value=\"{{a.sel}}\" hint-placeholder-val=\"{{ false }}\">\n<button style=\"display:flex;justify-content:space-between;align-items:center;height:56px;padding:0 10px 0 26px;border-radius:999px;border:1px solid #1E1E1C;background:#1E1E1C;color:#FFFFFF;font:inherit;font-size:16px;cursor:default\">{{a.label}}<span class=\"qs-pop\" style=\"width:36px;height:36px;border-radius:999px;background:#FFF88D;display:flex;align-items:center;justify-content:center\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#1E1E1C\" stroke-width=\"3\" aria-hidden=\"true\"><path d=\"M5 12l5 5 9-10\"></path></svg></span></button>\n</sc-if>\n<sc-if value=\"{{a.idle}}\" hint-placeholder-val=\"{{ true }}\">\n<button class=\"qs-opt\" onClick=\"{{a.pick}}\" style=\"display:flex;justify-content:space-between;align-items:center;height:56px;padding:0 10px 0 26px;border-radius:999px;border:1px solid #E6E6E6;background:#FFFFFF;color:#1E1E1C;font:inherit;font-size:16px;cursor:pointer;text-align:left\">{{a.label}}<span style=\"width:36px;height:36px;border-radius:999px;border:1px solid #C6C6C5;box-sizing:border-box\"></span></button>\n</sc-if>\n</sc-for>\n</div>\n<div style=\"display:flex;gap:28px;margin-top:24px;font-size:14px\">\n<sc-if value=\"{{v.canBack}}\" hint-placeholder-val=\"{{ false }}\"><button onClick=\"{{back}}\" style=\"background:none;border:0;padding:0;font:inherit;color:#757573;cursor:pointer\">← Back</button></sc-if>\n<a href=\"https://motivated.com/evaluation/ed-drive?p=1\" target=\"_blank\" rel=\"noopener\" style=\"color:#1E1E1C\">Skip and start online visit</a>\n</div>\n</div>\n</sc-if>\n</sc-for>\n\n\n<sc-if value=\"{{done}}\" hint-placeholder-val=\"{{ false }}\">\n<div class=\"qs-qin\" style=\"position:relative;display:flex;flex-direction:column;align-items:center\">\n<h2 style=\"margin:20px 0 0;text-align:center;font-weight:300;font-size:40px;line-height:1.1;letter-spacing:-0.02em\">Good news!<br>You’ve got options.</h2>\n<div style=\"display:flex;flex-direction:column;gap:12px;margin-top:32px\">\n<sc-for list=\"{{perks}}\" as=\"p\" hint-placeholder-count=\"3\">\n<div class=\"qs-qin\" style=\"{{p.delay}}\"><div style=\"display:flex;align-items:center;gap:12px;height:52px;padding:0 22px 0 12px;border-radius:999px;background:#F7F7F7;font-size:17px;font-weight:300\"><span class=\"qs-pop\" style=\"{{p.popDelay}}\"><span style=\"width:28px;height:28px;border-radius:999px;background:#FFF88D;display:flex;align-items:center;justify-content:center\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#1E1E1C\" stroke-width=\"3\" aria-hidden=\"true\"><path d=\"M5 12l5 5 9-10\"></path></svg></span></span>{{p.text}}</div></div>\n</sc-for>\n</div>\n<a href=\"https://motivated.com/evaluation/ed-drive?p=1\" target=\"_blank\" rel=\"noopener\" class=\"qs-cta qs-qin\" style=\"margin-top:32px;display:flex;align-items:center;gap:10px;height:52px;padding:0 32px;border-radius:999px;background:#1E1E1C;color:#FFFFFF;text-decoration:none;font-size:16px;animation-delay:.55s\">Find my treatment <span class=\"qs-arr\" style=\"display:inline-block\">→</span></a>\n<button onClick=\"{{restart}}\" style=\"margin-top:16px;background:none;border:0;font:inherit;font-size:13px;color:#757573;cursor:pointer;text-decoration:underline\">Start over</button>\n</div>\n</sc-if>\n\n</div>\n</div>",C:(function(DCLogic){
+class Component extends DCLogic {
+  constructor(p){
+    super(p);
+    this.state = { step: 0, picked: -1, answers: [] };
+    this.restart = () => this.setState({ step: 0, picked: -1, answers: [] });
+    // magnetic pills: each leans toward the pointer; nearer/larger pills pull more (depth)
+    this.pills = [null, null, null];
+    this.depth = [1, 0.7, 0.45];
+    this.t = [{x:0,y:0},{x:0,y:0},{x:0,y:0}];
+    this.c = [{x:0,y:0},{x:0,y:0},{x:0,y:0}];
+    this.p0 = (el) => { this.pills[0] = el; };
+    this.p1 = (el) => { this.pills[1] = el; };
+    this.p2 = (el) => { this.pills[2] = el; };
+    this.onMove = (e) => {
+      this.pills.forEach((el, i) => {
+        if (!el) return;
+        const r = el.getBoundingClientRect();
+        const dx = e.clientX - (r.left + r.width/2 - this.c[i].x), dy = e.clientY - (r.top + r.height/2 - this.c[i].y);
+        const k = Math.max(0, 1 - Math.hypot(dx, dy) / 700);
+        const s = 0.1 * this.depth[i] * (0.3 + 0.7 * k), cap = 36 * this.depth[i];
+        this.t[i].x = Math.max(-cap, Math.min(cap, dx * s));
+        this.t[i].y = Math.max(-cap, Math.min(cap, dy * s));
+      });
+    };
+    this.onLeave = () => { this.t.forEach(p => { p.x = 0; p.y = 0; }); };
+    this.back = () => { const s = this.state; this.setState({ step: Math.max(0, s.step - 1), picked: -1, answers: s.answers.slice(0, -1) }); };
+  }
+  componentDidMount(){
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const tick = () => {
+      this.pills.forEach((el, i) => {
+        const c = this.c[i], t = this.t[i];
+        c.x += (t.x - c.x) * 0.07; c.y += (t.y - c.y) * 0.07;
+        if (el && !reduce) el.style.transform = 'translate(' + c.x.toFixed(2) + 'px,' + c.y.toFixed(2) + 'px) rotate(' + (c.x * 0.3).toFixed(2) + 'deg)';
+      });
+      this.raf = requestAnimationFrame(tick);
+    };
+    this.raf = requestAnimationFrame(tick);
+  }
+  componentWillUnmount(){ clearTimeout(this.timer); cancelAnimationFrame(this.raf); }
+  renderVals() {
+    const { step, picked, answers } = this.state;
+    // copy taken word for word from motivated.com/lp/get-hard-plus-drive-1
+    const qs = [
+      { title:'How do you want to improve your sex life?', answers:['Stronger erections','Last longer','All of the above'] },
+      { title:'How quickly do you want to get hard when the mood is right?', answers:['As soon as possible','I don’t mind waiting'] },
+      { title:'Do you want to skip office visits and do it 100% online?', answers:['Yes','Doesn’t matter'] }
+    ];
+    const done = step >= qs.length;
+    const pick = (i, label) => () => {
+      if (this.state.picked !== -1) return;
+      this.setState({ picked: i });
+      this.timer = setTimeout(() => { const s = this.state; this.setState({ step: s.step + 1, picked: -1, answers: s.answers.concat(label) }); }, 420);
+    };
+    const views = qs.map((q, qi) => ({
+      show: !done && qi === step,
+      title: q.title,
+      canBack: qi > 0,
+      answers: q.answers.map((label, i) => ({ label, sel: qi === step && picked === i, idle: !(qi === step && picked === i), pick: pick(i, label) }))
+    }));
+    const filled = done ? 3 : step + (picked !== -1 ? 1 : 0);
+    return {
+      views, done,
+      chips: answers,
+      counter: done ? 'Done' : (step + 1) + ' of 3',
+      segs: [0,1,2].map(i => ({ fill: 'height:100%;border-radius:999px;background:#1E1E1C;transition:width .5s cubic-bezier(.2,.7,.2,1);width:' + (i < filled ? '100%' : '0%') })),
+      perks: ['Free online assessment','Prescribed by licensed doctors','Free 2-day discreet delivery to you'].map((text, i) => ({
+        text, delay: 'animation-delay:' + (0.12 + i * 0.12) + 's', popDelay: 'display:flex;animation-delay:' + (0.25 + i * 0.12) + 's'
+      })),
+      back: this.back,
+      restart: this.restart,
+      onMove: this.onMove, onLeave: this.onLeave,
+      p0: this.p0, p1: this.p1, p2: this.p2
+    };
+  }
+}
+
+return Component;})(DCLogic)};
+DC["Options"]={tpl:"<div style=\"width:1440px;height:860px;box-sizing:border-box;padding:0;font-family:'Modern Gothic',system-ui,sans-serif;font-weight:400;color:#1E1E1C;background:linear-gradient(90deg,#FFFFFF 0%,rgba(255,255,255,0) 14%,rgba(255,255,255,0) 86%,#FFFFFF 100%),linear-gradient(180deg,#FFFFFF 0%,#F7F7F7 16%,#F7F7F7 80%,#FFFFFF 100%)\">\n<div onMouseMove=\"{{onMove}}\" onMouseLeave=\"{{onLeave}}\" style=\"height:100%;background:transparent;padding:88px 80px 0;box-sizing:border-box\">\n\n<span style=\"font-size:13px;background:#FFF88D;padding:6px 14px;border-radius:999px\">Rated 4.9 from 14,000+ reviews</span>\n<h2 style=\"margin:20px 0 0;font-weight:300;font-size:40px;line-height:1.1;letter-spacing:-0.02em\">Trusted by millions,<br>personalized to you.</h2>\n\n<div style=\"display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:44px\">\n<sc-for list=\"{{products}}\" as=\"p\" hint-placeholder-count=\"5\">\n<div class=\"op-card\" style=\"{{p.delay}}\">\n<div class=\"op-tile\" style=\"{{p.tile}}\">\n<div style=\"height:200px;display:flex;align-items:center;justify-content:center\">\n<div ref=\"{{p.ref}}\" style=\"will-change:transform\"><img class=\"op-prod\" src=\"{{p.img}}\" alt=\"{{p.name}}\" style=\"{{p.imgStyle}}\"></div>\n</div>\n<div style=\"display:flex;gap:4px;margin-top:8px\">\n<sc-if value=\"{{p.popular}}\" hint-placeholder-val=\"{{ false }}\"><span style=\"font-size:11px;background:#FFF88D;padding:3px 9px;border-radius:999px\">Most Popular</span></sc-if>\n<span style=\"font-size:11px;border:1px solid rgba(30,30,28,.25);padding:2px 8px;border-radius:999px\">Rx</span>\n</div>\n<div style=\"margin-top:10px;font-size:17px;letter-spacing:-0.01em;white-space:nowrap\">{{p.name}}</div>\n<div class=\"op-desc\" style=\"margin-top:6px;min-height:52px;font-size:13px;line-height:1.35;color:#494947\">{{p.desc}}</div>\n<a class=\"op-choose\" href=\"{{p.href}}\" target=\"_blank\" rel=\"noopener\" style=\"margin-top:14px;display:flex;justify-content:center;align-items:center;gap:8px;height:42px;border-radius:999px;background:#1E1E1C;color:#FFFFFF;text-decoration:none;font-size:14px\">Choose <span class=\"op-arr\" style=\"display:inline-block\">→</span></a>\n</div>\n</div>\n</sc-for>\n</div>\n\n<p style=\"margin:32px 0 0;font-size:13px;line-height:1.5;color:#757573\">The featured products include compounded drugs. The FDA does not approve or evaluate compounded drugs for safety, effectiveness, or quality.<br>Only available if prescribed after an online consultation with a healthcare provider. Results may vary.</p>\n\n</div>\n</div>",C:(function(DCLogic){
+class Component extends DCLogic {
+  constructor(p){
+    super(p);
+    const N = 5;
+    this.els = new Array(N).fill(null);
+    this.t = Array.from({length:N}, () => ({x:0,y:0}));
+    this.c = Array.from({length:N}, () => ({x:0,y:0,r:0}));
+    this.t.forEach(t => { t.r = 0; });
+    this.refs = Array.from({length:N}, (_, i) => (el) => { this.els[i] = el; });
+    // magnetic products: each leans toward the pointer when it is near its card
+    this.onMove = (e) => {
+      this.els.forEach((el, i) => {
+        if (!el) return;
+        const r = el.getBoundingClientRect();
+        const dx = e.clientX - (r.left + r.width/2 - this.c[i].x), dy = e.clientY - (r.top + r.height/2 - this.c[i].y);
+        const k = Math.max(0, 1 - Math.hypot(dx, dy) / 260);
+        this.t[i].x = Math.max(-8, Math.min(8, dx * 0.05 * k));
+        this.t[i].y = Math.max(-8, Math.min(8, dy * 0.05 * k));
+        this.t[i].r = Math.max(-9, Math.min(9, dx * 0.06 * k));
+      });
+    };
+    this.onLeave = () => { this.t.forEach(p => { p.x = 0; p.y = 0; p.r = 0; }); };
+  }
+  componentDidMount(){
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // the pills fade and rise in one after another when the row scrolls into view
+    const cards = this.els.map(el => el && el.querySelector('.op-prod')).filter(Boolean);
+    cards.forEach((c, i) => { c.style.transitionDelay = '0s,' + (i * 0.12) + 's,' + (i * 0.12) + 's'; });
+    if (!reduce && 'IntersectionObserver' in window && cards.length) {
+      cards.forEach(c => c.classList.add('pre'));
+      this.cio = new IntersectionObserver((es) => {
+        if (es.some(x => x.isIntersecting)) { cards.forEach(c => c.classList.remove('pre')); this.cio.disconnect(); }
+      }, { threshold: 0.25 });
+      this.cio.observe(cards[0].closest('.op-card').parentElement);
+    }
+    const tick = () => {
+      this.els.forEach((el, i) => {
+        const c = this.c[i], t = this.t[i];
+        c.x += (t.x - c.x) * 0.06; c.y += (t.y - c.y) * 0.06; c.r += (t.r - c.r) * 0.06;
+        if (el && !reduce) el.style.transform = 'translate(' + c.x.toFixed(2) + 'px,' + c.y.toFixed(2) + 'px) rotate(' + c.r.toFixed(2) + 'deg)';
+      });
+      this.raf = requestAnimationFrame(tick);
+    };
+    this.raf = requestAnimationFrame(tick);
+  }
+  componentWillUnmount(){ cancelAnimationFrame(this.raf); if (this.cio) this.cio.disconnect(); }
+  renderVals() {
+    // copy word for word from motivated.com/lp/get-hard-plus-drive-1; heading from motivated.com
+    const items = [
+      { name:'Motivated Hard+® Drive', desc:'Fast-acting 4-in-1 chew for stronger erections that also targets arousal.', img:'a/77870916bd4d2687fd3921bf5d547ac5.png', w:150, popular:true, tint:'#DCEBFA', href:'https://motivated.com/evaluation/ed-drive?p=1' },
+      { name:'Motivated Hard+® Energy', desc:'Fast-acting chew with Sildenafil, Tadalafil, and energy support.', img:'a/49482db2ea2dfcedf5cc9789ec060425.png', w:150, popular:false, tint:'#F7F3CC', href:'https://motivated.com/evaluation/ed-drive?p=1' },
+      { name:'Motivated Hard+® Control', desc:'A 3-in-1 chew designed for stronger erections and to help delay ejaculation.', img:'a/419b26ec52dc8b54d4d333dffb35fc3b.png', w:150, popular:false, tint:'#DDF3F6', href:'https://motivated.com/evaluation/ed-drive?p=1' },
+      { name:'Generic Viagra®', desc:'Contains the active ingredient in Viagra® to get hard for less.', img:'a/6782fc106e79ee90d15e1b59cad28dd3.png', w:104, popular:false, tint:'#DCE5F7', href:'https://motivated.com/evaluation/ed-drive?p=1' },
+      { name:'Generic Cialis®', desc:'Contains the active ingredient in Cialis® to last longer for less.', img:'a/c9e5b781d5178c29f134b780f06bfade.png', w:112, popular:false, tint:'#FBEFC8', href:'https://motivated.com/evaluation/ed-drive?p=1' }
+    ];
+    return {
+      onMove: this.onMove, onLeave: this.onLeave,
+      products: items.map((p, i) => ({
+        ...p,
+        ref: this.refs[i],
+        delay: '',
+        tile: 'border-radius:20px;padding:16px 18px 18px;box-sizing:border-box;background:linear-gradient(180deg,#FFFFFF 0%,#FFFFFF 30%,' + p.tint + ' 100%)',
+        imgStyle: 'display:block;width:' + p.w + 'px'
+      }))
+    };
+  }
+}
+
+return Component;})(DCLogic)};
+DC["Overview"]={tpl:"<div style=\"width:1440px;height:800px;box-sizing:border-box;padding:16px;font-family:'Modern Gothic',system-ui,sans-serif;font-weight:400;color:#1E1E1C;background:#FFFFFF\">\n<div ref=\"{{rootRef}}\" onMouseEnter=\"{{revealAll}}\" onMouseMove=\"{{onMove}}\" onMouseLeave=\"{{onLeave}}\" style=\"position:relative;height:100%;border-radius:40px;background:linear-gradient(100deg,#C9E2F7 0%,#E4EFF9 45%,#F7F7F7 100%);overflow:hidden;box-sizing:border-box;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:0 96px\">\n\n<div>\n<span style=\"font-size:13px;background:#FFF88D;padding:6px 14px;border-radius:999px\">Get to know</span>\n<h2 style=\"margin:20px 0 0;font-weight:300;font-size:48px;line-height:1.06;letter-spacing:-0.03em\">Motivated Hard+® Drive</h2>\n\n<div style=\"margin-top:36px;display:flex;flex-direction:column;gap:6px;max-width:500px\">\n<sc-for list=\"{{benefits}}\" as=\"b\" hint-placeholder-count=\"4\">\n<div class=\"ov-row\" style=\"{{b.style}}\">\n<span class=\"ov-chk\" style=\"flex:none;width:28px;height:28px;border-radius:50%;background:#1E1E1C;display:flex;align-items:center;justify-content:center\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 12 12\" aria-hidden=\"true\"><path d=\"M2.5 6.2l2.3 2.3 4.7-5\" stroke=\"#FFF88D\" stroke-width=\"1.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></svg></span>\n<span style=\"font-size:17px;line-height:1.3\">{{b.lead}}<span style=\"font-weight:500\">{{b.ing}}</span></span>\n</div>\n</sc-for>\n</div>\n\n<div style=\"margin-top:36px;display:inline-flex;flex-direction:column;align-items:center;gap:14px\">\n<a class=\"ov-cta\" href=\"https://motivated.com/evaluation/ed-drive?p=1\" target=\"_blank\" rel=\"noopener\" style=\"display:flex;align-items:center;gap:8px;height:48px;padding:0 36px;border-radius:999px;background:#1E1E1C;color:#FFFFFF;text-decoration:none;font-size:16px\">Get started <span class=\"ov-arr\" style=\"display:inline-block\">→</span></a>\n<a href=\"#\" style=\"font-size:13px;color:#757573;text-underline-offset:3px\">Important safety information</a>\n</div>\n</div>\n\n<div style=\"position: relative; height: 100%; display: flex; align-items: center; justify-content: center; width: 457px\">\n<div ref=\"{{stageRef}}\" style=\"position:relative;width:560px;height:600px\">\n<div ref=\"{{shadowRef}}\" style=\"position:absolute;left:250px;top:512px;width:180px;height:24px;margin:-12px 0 0 -90px;border-radius:50%;background:radial-gradient(closest-side,rgba(30,30,28,.20),rgba(30,30,28,0))\"></div>\n<sc-for list=\"{{layers}}\" as=\"l\" hint-placeholder-count=\"4\">\n<div ref=\"{{l.mag}}\" style=\"{{l.pos}}\"><div ref=\"{{l.ent}}\" style=\"{{l.base}}\"><img class=\"{{l.cls}}\" src=\"{{l.src}}\" alt=\"{{l.alt}}\" style=\"{{l.img}}\"></div></div>\n</sc-for>\n</div>\n</div>\n\n<p style=\"position:absolute;left:96px;bottom:32px;margin:0;max-width:860px;font-size:13px;line-height:1.5;color:#757573\">Motivated Hard+® Drive is a compounded drug. The FDA does not approve or evaluate compounded drugs for safety, effectiveness, or quality. Only available if prescribed after an online consultation with a healthcare provider. Results may vary.</p>\n</div>\n</div>",C:(function(DCLogic){
+class Component extends DCLogic {
+  constructor(p){
+    super(p);
+    this.state = { on: false };
+    this.t = {x:0,y:0}; this.c = {x:0,y:0};
+    // bottle + three chews: positions in the 560x600 stage, the bottle tilted so the chews spill from its cap
+    const CAP = {x:202, y:166};
+    this.L = [
+      { src:'a/52f0047141864c2cef6196983ea2b772.png', alt:'Motivated Hard+ Drive bottle', x:260, y:327, w:160, rot:-20, depth:0.35 },
+      { src:'a/165e91a67057a9c1d70854b7defdd421.png', alt:'', x:128, y:137, w:44, rot:8, depth:1 },
+      { src:'a/1b03a25a5aa3b90eff449d9aec1f16b4.png', alt:'', x:100, y:223, w:38, rot:-12, depth:0.8 },
+      { src:'a/1b03a25a5aa3b90eff449d9aec1f16b4.png', alt:'', x:220, y:97, w:30, rot:24, depth:0.6 }
+    ].map(o => ({ ...o, from: { x: CAP.x - o.x, y: CAP.y - o.y } }));
+    this.mags = []; this.ents = [];
+    this.magRefs = this.L.map((_, i) => (el) => { this.mags[i] = el; });
+    this.entRefs = this.L.map((_, i) => (el) => { this.ents[i] = el; });
+    this.stageRef = (el) => { this.stage = el; };
+    this.shadowRef = (el) => { this.shadow = el; };
+    this.played = false;
+    // everything leans toward the pointer; the chews, nearer the viewer, travel further than the bottle
+    this.onMove = (e) => {
+      this.play();
+      if (!this.stage) return;
+      const r = this.stage.getBoundingClientRect();
+      const dx = e.clientX - (r.left + r.width/2), dy = e.clientY - (r.top + r.height/2);
+      const k = Math.max(0, 1 - Math.hypot(dx, dy) / 900);
+      this.t.x = Math.max(-28, Math.min(28, dx * 0.06 * k));
+      this.t.y = Math.max(-28, Math.min(28, dy * 0.06 * k));
+    };
+    this.play = () => {
+      if (this.played) return; this.played = true;
+      const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      this.ents.forEach((el, i) => {
+        if (!el) return;
+        el.style.opacity = '';
+        if (reduce || !el.animate) return;
+        const o = this.L[i];
+        const kf = i === 0
+          ? [{ opacity: 0, transform: 'translateY(70px) rotate(0deg)' }, { opacity: 1, transform: 'rotate(' + o.rot + 'deg)' }]
+          : [{ opacity: 0, transform: 'translate(' + o.from.x + 'px,' + o.from.y + 'px) scale(.15) rotate(' + (o.rot - 140) + 'deg)' },
+             { opacity: 1, offset: 0.35 },
+             { opacity: 1, transform: 'rotate(' + o.rot + 'deg)' }];
+        el.animate(kf, i === 0
+          ? { duration: 1100, easing: 'cubic-bezier(.2,.7,.2,1)', fill: 'both' }
+          : { duration: 1000, delay: 650 + (i - 1) * 140, easing: 'cubic-bezier(.34,1.45,.64,1)', fill: 'both' });
+      });
+      if (this.shadow && this.shadow.animate && !reduce) this.shadow.animate([{ opacity: 0, transform: 'scale(.6)' }, { opacity: 1, transform: 'none' }], { duration: 1100, easing: 'cubic-bezier(.2,.7,.2,1)', fill: 'both' });
+    };
+    this.onLeave = () => { this.t.x = 0; this.t.y = 0; };
+    this.revealAll = () => { (this.rows || []).forEach(r => r.classList.remove('pre')); this.play(); };
+  }
+  componentDidMount(){
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // benefits rise in one by one as each scrolls into view; they stay visible if anything here is unsupported
+    this.rows = this.root ? Array.from(this.root.querySelectorAll('.ov-row')) : [];
+    if (!reduce && 'IntersectionObserver' in window && this.rows.length) {
+      this.rows.forEach(r => r.classList.add('pre'));
+      this.io = new IntersectionObserver((es) => {
+        es.forEach(x => { if (x.isIntersecting) { x.target.classList.remove('pre'); this.io.unobserve(x.target); } });
+      }, { threshold: 0.6, rootMargin: '0px 0px -8% 0px' });
+      this.rows.forEach(r => this.io.observe(r));
+    }
+    // the bottle and chews wait off-stage until the visual scrolls into view
+    if (!reduce && 'IntersectionObserver' in window && this.stage && this.ents.every(el => el && el.animate)) {
+      this.ents.forEach(el => { el.style.opacity = '0'; });
+      if (this.shadow) this.shadow.style.opacity = '0';
+      this.io2 = new IntersectionObserver((es) => { if (es.some(x => x.isIntersecting)) { if (this.shadow) this.shadow.style.opacity = ''; this.play(); this.io2.disconnect(); } }, { threshold: 0.45 });
+      this.io2.observe(this.stage);
+    } else { this.played = true; }
+    const tick = () => {
+      const c = this.c, t = this.t;
+      c.x += (t.x - c.x) * 0.06; c.y += (t.y - c.y) * 0.06;
+      if (!reduce) {
+        this.mags.forEach((el, i) => {
+          if (!el) return;
+          const d = this.L[i].depth;
+          el.style.transform = 'translate(calc(-50% + ' + (c.x * d).toFixed(2) + 'px),calc(-50% + ' + (c.y * d).toFixed(2) + 'px)) rotate(' + (c.x * d * (i ? 0.35 : 0.08)).toFixed(2) + 'deg)';
+        });
+        if (this.shadow) this.shadow.style.translate = (c.x * 0.3).toFixed(2) + 'px 0';
+      }
+      this.raf = requestAnimationFrame(tick);
+    };
+    this.raf = requestAnimationFrame(tick);
+  }
+  componentWillUnmount(){ cancelAnimationFrame(this.raf); if (this.io) this.io.disconnect(); if (this.io2) this.io2.disconnect(); }
+  renderVals() {
+    // copy word for word from motivated.com/lp/get-hard-plus-drive-1 ("Get to know Motivated Hard+® Drive" section)
+    const items = [
+      ['Get hard in about 15 minutes with ', 'Sildenafil'],
+      ['Stay ready for up to 36 hours with ', 'Tadalafil'],
+      ['Targets arousal in the brain with ', 'PT-141'],
+      ['Intimacy & connection with ', 'Oxytocin']
+    ];
+    return {
+      onMove: this.onMove, onLeave: this.onLeave, rootRef: this.rootRef, stageRef: this.stageRef, shadowRef: this.shadowRef,
+      layers: this.L.map((o, i) => ({
+        src: o.src, alt: o.alt, mag: this.magRefs[i], ent: this.entRefs[i], cls: 'ov-fl' + i,
+        pos: 'position:absolute;left:' + o.x + 'px;top:' + o.y + 'px;transform:translate(-50%,-50%);will-change:transform;z-index:' + (i ? 2 : 1),
+        base: 'transform:rotate(' + o.rot + 'deg)',
+        img: 'display:block;width:' + o.w + 'px;height:auto' + (i ? ';filter:drop-shadow(0 8px 10px rgba(30,30,28,.16))' : '')
+      })), revealAll: this.revealAll,
+      benefits: items.map(([lead, ing], i) => ({
+        lead, ing,
+        style: 'display:flex;align-items:center;gap:14px;padding:12px 14px;margin-left:-14px;border-radius:16px;transition-delay:' + (i * 0.12) + 's'
+      }))
+    };
+  }
+}
+
+return Component;})(DCLogic)};
+DC["News"]={tpl:"<div onMouseEnter=\"{{pause}}\" onMouseLeave=\"{{resume}}\" style=\"width:1440px;height:320px;box-sizing:border-box;padding:0;font-family:'Modern Gothic',system-ui,sans-serif;font-weight:400;color:#1E1E1C;background:#FFFFFF;display:flex;flex-direction:column;align-items:center\">\n<div class=\"nw-strip\" style=\"width:100%;margin-top:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)\">\n<div class=\"nw-track\">\n<sc-for list=\"{{sets}}\" as=\"s\" hint-placeholder-count=\"2\">\n<div class=\"nw-set\">\n<sc-for list=\"{{s.logos}}\" as=\"l\" hint-placeholder-count=\"6\">\n<img class=\"nw-logo\" src=\"{{l.src}}\" alt=\"{{l.alt}}\">\n</sc-for>\n</div>\n</sc-for>\n</div>\n</div><span style=\"font-size:13px;background:#FFF88D;padding:6px 14px;border-radius:999px\">In the news</span>\n\n<div style=\"height:96px;margin-top:12px;display:flex;align-items:center;justify-content:center;width:760px\">\n<p ref=\"{{quoteRef}}\" style=\"margin:0;text-align:center;font-weight:300;font-size:36px;line-height:1.15;letter-spacing:-0.02em\">{{text}}</p>\n</div>\n\n<div style=\"display:flex;gap:6px;margin-top:12px\">\n<sc-for list=\"{{dots}}\" as=\"d\" hint-placeholder-count=\"4\">\n<button class=\"nw-dot\" onClick=\"{{d.go}}\" aria-label=\"{{d.label}}\" style=\"{{d.style}}\"></button>\n</sc-for>\n</div>\n\n\n\n</div>",C:(function(DCLogic){
+class Component extends DCLogic {
+  constructor(p){
+    super(p);
+    this.state = { i: 0, key: 0 };
+    // quotes word for word from the "In the news" strip on motivated.com/lp/get-hard-plus-drive-1
+    this.quotes = [
+      '“The easiest and quickest solution for ED, period.”',
+      '“The fastest ED service we’ve come across.”',
+      '“The most affordable ED service online.”',
+      '“The future of ED treatment—fast, discreet, and delivered to you.”'
+    ];
+    this.paused = false;
+    this.quoteRef = (el) => { this.q = el; };
+    this.go = (i) => {
+      if (i === this.state.i) return;
+      this.setState({ i, key: this.state.key + 1 });
+      // one quote element, its entrance replayed on every change
+      const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (this.q && this.q.animate && !reduce) this.q.animate(
+        [{ opacity: 0, transform: 'translateY(12px)', filter: 'blur(4px)' }, { opacity: 1, transform: 'none', filter: 'blur(0)' }],
+        { duration: 700, easing: 'cubic-bezier(.2,.7,.2,1)' });
+    };
+    this.pause = () => { this.paused = true; };
+    this.resume = () => { this.paused = false; };
+    this.gos = this.quotes.map((_, i) => () => this.go(i));
+  }
+  componentDidMount(){
+    this.timer = setInterval(() => { if (!this.paused) this.go((this.state.i + 1) % this.quotes.length); }, 4500);
+  }
+  componentWillUnmount(){ clearInterval(this.timer); }
+  renderVals() {
+    const { i, key } = this.state;
+    return {
+      pause: this.pause, resume: this.resume,
+      sets: [0, 1].map(() => ({ logos: [
+        { src:'a/dd38ce92d4701115aecf92e53182b0de.png', alt:'LA Weekly' },
+        { src:'a/bf26206641446587297387e00decba99.png', alt:'The Washington Times' },
+        { src:'a/ced4ede8533dcd5c2737162813d57046.png', alt:'USA Today' },
+        { src:'a/61c72e74211eb998148f26ea8c807070.png', alt:'Miami Herald' },
+        { src:'a/2af6a9258b8f82e1fe7f89056de002e1.png', alt:'Benzinga' },
+        { src:'a/ef4d64681b9f85013195c8ed35c8af9c.png', alt:'Forbes' }
+      ] })),
+      text: this.quotes[i], quoteRef: this.quoteRef,
+      dots: this.quotes.map((_, n) => ({
+        go: this.gos[n],
+        label: 'Quote ' + (n + 1),
+        style: 'height:6px;border-radius:999px;width:' + (n === i ? 24 : 6) + 'px;background:' + (n === i ? '#1E1E1C' : '#C6C6C5')
+      }))
+    };
+  }
+}
+
+return Component;})(DCLogic)};
+DC["Stories"]={tpl:"<div ref=\"{{rootRef}}\" onMouseEnter=\"{{revealAll}}\" style=\"width:1440px;height:860px;box-sizing:border-box;padding:64px 80px 0;overflow:hidden;font-family:'Modern Gothic',system-ui,sans-serif;font-weight:400;color:#1E1E1C;background:#FFFFFF\">\n\n<div style=\"display:flex;align-items:center;justify-content:space-between\">\n<span style=\"font-size:13px;background:#FFF88D;padding:6px 14px;border-radius:999px\">Motivated member</span>\n<div style=\"display:flex;gap:8px\">\n<button class=\"sr-nav\" onClick=\"{{prev}}\" aria-label=\"Previous\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M10 3L5 8l5 5\" stroke=\"#1E1E1C\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>\n<button class=\"sr-nav\" onClick=\"{{next}}\" aria-label=\"Next\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M6 3l5 5-5 5\" stroke=\"#1E1E1C\" stroke-width=\"1.6\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>\n</div>\n</div>\n\n<div style=\"margin-top:28px;margin-right:-80px;overflow:hidden;cursor:grab\" ref=\"{{viewRef}}\" onPointerDown=\"{{down}}\" onPointerMove=\"{{drag}}\" onPointerUp=\"{{up}}\" onPointerCancel=\"{{up}}\" onPointerLeave=\"{{up}}\" onWheel=\"{{wheel}}\">\n<div ref=\"{{trackRef}}\" style=\"display:flex;gap:20px;width:max-content;padding-right:80px;will-change:transform;user-select:none;-webkit-user-select:none\">\n<sc-for list=\"{{cols}}\" as=\"col\" hint-placeholder-count=\"7\">\n<div style=\"width:360px;height:620px;display:flex;flex-direction:column;flex:none\">\n<sc-for list=\"{{col.items}}\" as=\"it\" hint-placeholder-count=\"1\">\n<div class=\"sr-it\" style=\"{{it.wrap}}\">\n<sc-if value=\"{{it.isVideo}}\" hint-placeholder-val=\"{{ true }}\">\n<div class=\"sr-vid\" onClick=\"{{it.play}}\" onMouseEnter=\"{{it.hoverOn}}\" onMouseLeave=\"{{it.hoverOff}}\" style=\"height:100%\">\n<img class=\"sr-poster\" src=\"{{it.poster}}\" alt=\"{{it.name}}\" draggable=\"false\">\n<div style=\"position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(180deg,rgba(30,30,28,0),rgba(30,30,28,.7))\"></div>\n<div class=\"sr-play\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 4.5v15l13-7.5z\" fill=\"#fff\"></path></svg></div>\n<div style=\"position:absolute;left:20px;bottom:20px;color:#FFFFFF\"><div style=\"font-size:22px;letter-spacing:-0.01em\">{{it.name}}</div><div style=\"margin-top:2px;font-size:12px;opacity:.75\">Motivated member</div></div>\n<div ref=\"{{it.slot}}\" style=\"position:absolute;inset:0;pointer-events:none\"></div>\n</div>\n</sc-if>\n<sc-if value=\"{{it.isReview}}\" hint-placeholder-val=\"{{ false }}\">\n<div class=\"sr-rev\" style=\"height:100%\">\n<div style=\"display:flex;align-items:center;justify-content:space-between\">\n<span style=\"display:flex;gap:3px\"><sc-for list=\"{{it.stars}}\" as=\"s\" hint-placeholder-count=\"5\"><svg class=\"sr-st\" style=\"{{s.d}}\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect width=\"24\" height=\"24\" fill=\"#00B67A\"></rect><path d=\"M12 4l2.4 5.2 5.6.5-4.2 3.8 1.3 5.5L12 16.2 6.9 19l1.3-5.5L4 9.7l5.6-.5z\" fill=\"#fff\"></path></svg></sc-for></span>\n<span style=\"display:flex;align-items:center;gap:3px;font-weight:500;font-size:12px\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z\" fill=\"#00B67A\"></path></svg>Trustpilot</span>\n</div>\n<p style=\"margin:20px 0 0;font-size:15px;line-height:1.4;white-space:pre-line\">{{it.text}}</p>\n<div style=\"margin-top:auto;font-size:12px;color:#757573\">Motivated verified member</div>\n</div>\n</sc-if>\n</div>\n</sc-for>\n</div>\n</sc-for>\n</div>\n</div>\n\n<div style=\"margin-top:28px;display:flex;align-items:center;gap:24px\">\n<div style=\"flex:1;height:2px;border-radius:2px;background:#E6E6E6;position:relative;overflow:hidden\"><div ref=\"{{barRef}}\" style=\"position:absolute;left:0;top:0;bottom:0;width:30%;border-radius:2px;background:#1E1E1C\"></div></div>\n</div>\n\n<p style=\"margin:28px auto 0;text-align:center;font-size:13px;line-height:1.5;color:#757573\">*Motivated members featured in the videos received free product and/or compensation for their testimonials.</p>\n</div>",C:(function(DCLogic){
+class Component extends DCLogic {
+  constructor(p){
+    super(p);
+    const V = 'https://scdn.motivated.com/video/upload/f_auto,q_auto/v1/uploads/';
+    // member names and disclaimer word for word from the reviews section on motivated.com
+    const vid = (name, poster, src, flex) => ({ isVideo:true, isReview:false, name, poster, src, flex });
+    const rev = (text) => ({ isVideo:false, isReview:true, text, flex:1 });
+    const A = vid('Alexander M', 'a/91b1b104f0d8626dac49f85614dd3b68.jpg', V + 'Alexander_M_Long_resize_1_ed28ea8352', 1);
+    const N = vid('Andy P', 'a/9f8006afc563fee347a1922afdf97fe4.jpg', V + 'Andy_Long_1_78db14d1ac', 1);
+    const D = vid('Daniel J', 'a/d605ad9a0db0f3ce324281ad96ad6194.jpg', V + 'Daniel_J_Long_resize_1_4c35c12bcc', 1);
+    const C = vid('Nicolas A.', 'a/ced80cc5c053311a06ef96caf3e56bfe.jpg', V + 'Nicholas_S_Long_resize_2_2af2b1e31e', 1);
+    // a horizontal track of member videos
+    this.layout = [[A], [N], [D], [C]];
+    this.slots = {};
+    this.rootRef = (el) => { this.root = el; };
+    this.revealAll = () => { (this.items || []).forEach(r => r.classList.remove('sr-pre')); };
+    // play the member's video in place; if the video cannot load here, open it on motivated.com
+    this.player = (key, src) => () => {
+      if (this.moved > 6) return;
+      const slot = this.slots[key];
+      if (!slot || slot.querySelector('video[controls]')) return;
+      const v = document.createElement('video');
+      const pv = this.previews[key]; if (pv) { pv.remove(); delete this.previews[key]; }
+      v.src = src; v.controls = true; v.playsInline = true; v.autoplay = true;
+      v.style.pointerEvents = 'auto';
+      v.onerror = () => { v.remove(); window.open('https://motivated.com/', '_blank', 'noopener'); };
+      slot.appendChild(v);
+      v.play && v.play().catch(() => {});
+    };
+    this.slotRefs = {};
+    // hovering a card plays a silent preview of that member's video, if it can load here
+    this.previews = {};
+    this.hoverOn = (key, src) => () => {
+      const slot = this.slots[key]; if (!slot || slot.querySelector('video[controls]')) return;
+      let v = this.previews[key];
+      if (!v) { v = document.createElement('video'); v.className = 'sr-prev'; v.src = src; v.muted = true; v.loop = true; v.playsInline = true; v.preload = 'auto';
+        v.onplaying = () => v.classList.add('on'); v.onerror = () => v.remove(); slot.appendChild(v); this.previews[key] = v; }
+      v.play && v.play().catch(() => {});
+    };
+    this.hoverOff = (key) => () => { const v = this.previews[key]; if (v) { v.classList.remove('on'); v.pause && v.pause(); } };
+    // slider: drag with the pointer (with a little momentum), scroll sideways, or use the arrows
+    this.x = 0; this.tx = 0; this.dragging = false; this.moved = 0;
+    this.viewRef = (el) => { this.view = el; };
+    this.trackRef = (el) => { this.track = el; };
+    this.barRef = (el) => { this.bar = el; };
+    this.max = () => (this.track && this.view) ? Math.max(0, this.track.scrollWidth - this.view.clientWidth) : 0;
+    this.clamp = (v) => Math.max(-this.max(), Math.min(0, v));
+    this.down = (e) => { this.dragging = true; this.moved = 0; this.sx = e.clientX; this.st = this.tx; this.vx = 0; this.lx = e.clientX; if (this.view) this.view.style.cursor = 'grabbing'; };
+    this.drag = (e) => {
+      if (!this.dragging) return;
+      const d = e.clientX - this.sx; this.moved = Math.max(this.moved, Math.abs(d));
+      this.vx = e.clientX - this.lx; this.lx = e.clientX;
+      let v = this.st + d; const m = -this.max();
+      if (v > 0) v *= 0.35; else if (v < m) v = m + (v - m) * 0.35;   // soft edges
+      this.tx = v;
+    };
+    this.up = () => { if (!this.dragging) return; this.dragging = false; this.tx = this.clamp(this.tx + this.vx * 12); if (this.view) this.view.style.cursor = 'grab'; };
+    this.wheel = (e) => { const d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : 0; if (d) { this.tx = this.clamp(this.tx - d); } };
+    this.step = 380;
+    this.prev = () => { this.tx = this.clamp(Math.round((this.tx + this.step) / this.step) * this.step); };
+    this.next = () => { this.tx = this.clamp(Math.round((this.tx - this.step) / this.step) * this.step); };
+  }
+  componentDidMount(){
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // cards rise in, column by column, as they scroll into view; they stay visible if anything here is unsupported
+    this.items = this.root ? Array.from(this.root.querySelectorAll('.sr-it')) : [];
+    if (!reduce && 'IntersectionObserver' in window && this.items.length) {
+      this.items.forEach(r => r.classList.add('sr-pre'));
+      this.io = new IntersectionObserver((es) => {
+        es.forEach(x => { if (x.isIntersecting) { x.target.classList.remove('sr-pre'); this.io.unobserve(x.target); } });
+      }, { threshold: 0.25 });
+      this.items.forEach(r => this.io.observe(r));
+    }
+    const tick = () => {
+      if (!this.dragging) this.tx = this.clamp(this.tx);
+      this.x += (this.tx - this.x) * (reduce ? 1 : (this.dragging ? 0.35 : 0.1));
+      if (this.track) this.track.style.transform = 'translate3d(' + this.x.toFixed(2) + 'px,0,0)';
+      if (this.bar && this.view && this.track) {
+        const vw = this.view.clientWidth, tw = this.track.scrollWidth, w = Math.min(1, vw / tw);
+        const p = this.max() ? Math.min(1, Math.max(0, -this.x / this.max())) : 0;
+        this.bar.style.width = (w * 100).toFixed(2) + '%';
+        this.bar.style.left = (p * (1 - w) * 100).toFixed(2) + '%';
+      }
+      this.raf = requestAnimationFrame(tick);
+    };
+    this.raf = requestAnimationFrame(tick);
+  }
+  componentWillUnmount(){ cancelAnimationFrame(this.raf); if (this.io) this.io.disconnect(); }
+  renderVals() {
+    return {
+      rootRef: this.rootRef, revealAll: this.revealAll,
+      viewRef: this.viewRef, trackRef: this.trackRef, barRef: this.barRef,
+      down: this.down, drag: this.drag, up: this.up, wheel: this.wheel, prev: this.prev, next: this.next,
+      five: [1,2,3,4,5],
+      cols: this.layout.map((items, c) => ({
+        items: items.map((it, r) => {
+          const key = c + '-' + r;
+          if (!this.slotRefs[key]) this.slotRefs[key] = (el) => { this.slots[key] = el; };
+          const delay = Math.min(c, 4) * 0.08 + r * 0.1;
+          return {
+            ...it,
+            slot: this.slotRefs[key],
+            play: it.isVideo ? this.player(key, it.src) : null,
+            hoverOn: it.isVideo ? this.hoverOn(key, it.src) : null,
+            hoverOff: it.isVideo ? this.hoverOff(key) : null,
+            wrap: 'flex:' + it.flex + ' 1 0;min-height:0;transition-delay:' + delay.toFixed(2) + 's',
+            stars: [0,1,2,3,4].map(n => ({ d: 'transition-delay:' + (delay + 0.35 + n * 0.07).toFixed(2) + 's' }))
+          };
+        })
+      }))
+    };
+  }
+}
+
+return Component;})(DCLogic)};
+DC["Trust"]={tpl:"<div style=\"width:1440px;height:860px;box-sizing:border-box;padding:56px 0 0;overflow:hidden;font-family:'Modern Gothic',system-ui,sans-serif;font-weight:400;color:#1E1E1C;background:#FFFFFF\">\n\n<div style=\"padding:0 80px;display:flex;flex-direction:column;align-items:center;text-align:center\">\n<div style=\"display:flex;flex-direction:column;align-items:center\">\n<span style=\"font-size:13px;background:#FFF88D;padding:6px 14px;border-radius:999px\">Real people, real results</span>\n<h2 style=\"margin:20px 0 0;font-weight:300;font-size:48px;line-height:1.06;letter-spacing:-0.03em\">Don’t just take our word for it.</h2>\n</div>\n<div style=\"margin-top:24px;display:flex;flex-direction:column;align-items:center;gap:8px\">\n<div style=\"display:flex;align-items:center;gap:10px\">\n<b style=\"font-weight:500;font-size:20px\">Excellent</b>\n<span style=\"display:flex;gap:2px\"><sc-for list=\"{{five}}\" as=\"s\" hint-placeholder-count=\"5\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect width=\"24\" height=\"24\" fill=\"#00B67A\"></rect><path d=\"M12 4l2.4 5.2 5.6.5-4.2 3.8 1.3 5.5L12 16.2 6.9 19l1.3-5.5L4 9.7l5.6-.5z\" fill=\"#fff\"></path></svg></sc-for></span>\n<span style=\"display:flex;align-items:center;gap:4px;font-weight:500;font-size:15px\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z\" fill=\"#00B67A\"></path></svg>Trustpilot</span>\n</div>\n<span style=\"font-size:14px;color:#494947\">Rated <b style=\"font-weight:500;color:#1E1E1C\">4.9/5</b> based on <b style=\"font-weight:500;color:#1E1E1C\">14K+ reviews</b></span>\n</div>\n</div>\n\n\n<div class=\"belt\" style=\"margin-top:48px;display:flex;flex-direction:column;gap:20px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)\">\n<sc-for list=\"{{rows}}\" as=\"row\" hint-placeholder-count=\"2\">\n<div class=\"{{row.cls}}\">\n<sc-for list=\"{{row.sets}}\" as=\"set\" hint-placeholder-count=\"2\">\n<div class=\"tp-set\">\n<sc-for list=\"{{set.items}}\" as=\"it\" hint-placeholder-count=\"6\">\n<div class=\"tp-rev\">\n<div style=\"display:flex;align-items:center;justify-content:space-between\">\n<span style=\"display:flex;gap:3px\"><sc-for list=\"{{it.stars}}\" as=\"s\" hint-placeholder-count=\"5\"><svg class=\"tp-st\" style=\"{{s.d}}\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect width=\"24\" height=\"24\" fill=\"#00B67A\"></rect><path d=\"M12 4l2.4 5.2 5.6.5-4.2 3.8 1.3 5.5L12 16.2 6.9 19l1.3-5.5L4 9.7l5.6-.5z\" fill=\"#fff\"></path></svg></sc-for></span>\n<span style=\"display:flex;align-items:center;gap:3px;font-weight:500;font-size:12px\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z\" fill=\"#00B67A\"></path></svg>Trustpilot</span>\n</div>\n<p style=\"margin:18px 0 0;font-size:15px;line-height:1.4;white-space:pre-line\">{{it.text}}</p>\n<div style=\"margin-top:auto;font-size:12px;color:#757573\">Motivated verified member</div>\n</div>\n</sc-for>\n</div>\n</sc-for>\n</div>\n</sc-for>\n</div>\n\n<p style=\"margin:32px 0 0;text-align:center;font-size:13px;line-height:1.5;color:#757573\">Trustpilot reviews were not incentivized. Individual experiences and results may vary.</p>\n</div>",C:(function(DCLogic){
+class Component extends DCLogic {
+  constructor(p){
+    super(p);
+    // the reviews move only when the arrows are pressed, one card at a time
+    this.state = { i: 0 };
+    this.MAX = 3;
+    this.prev = () => this.setState({ i: Math.max(0, this.state.i - 1) });
+    this.next = () => this.setState({ i: Math.min(this.MAX, this.state.i + 1) });
+  }
+  renderVals() {
+    const shift = this.state.i * 400;
+    // review text and disclaimer word for word from the reviews section on motivated.com
+    const R = [
+      'This product is amazing.\nI tried it for the first time and can tell you, it’s everything they say it would be!',
+      'The experience was very easy and the information provided was very educational. I look forward to having the experience I had years ago.\nYour product is very good. THANKS',
+      'All I can say is that it works.\nCan\'t be happier & neither can the wife.',
+      'Motivated is helping men like myself find renewed confidence, and the ability to rise to the occasion.\nThey have a very user friendly process that is easy to use and get started.',
+      'Fast & easy. Clear and well explained.\nI feel safe and comfortable knowing that a real physician will review my case. Great job Motivated! Highly recommended!',
+      'The best product I’ve ever tried.\nLonger lasting and more intense experience.'
+    ];
+    const card = (text) => ({ text, stars: [0,1,2,3,4].map(n => ({ d: 'animation-delay:' + (n * 0.06).toFixed(2) + 's' })) });
+    const top = R.map(card), bottom = [R[3], R[5], R[1], R[4], R[0], R[2]].map(card);
+    return {
+      five: [1,2,3,4,5],
+      prev: this.prev, next: this.next, prevCls: 'tp-nav' + (this.state.i === 0 ? ' off' : ''), nextCls: 'tp-nav' + (this.state.i === this.MAX ? ' off' : ''),
+      rows: [
+        { cls: 'tp-row l', sets: [{ items: top }, { items: top }] },
+        { cls: 'tp-row r', sets: [{ items: bottom }, { items: bottom }] }
+      ]
+    };
+  }
+}
+
+return Component;})(DCLogic)};
+DC["Steps"]={tpl:"<div style=\"width:1440px;height:860px;box-sizing:border-box;padding:96px 0 0;overflow:hidden;font-family:'Modern Gothic',system-ui,sans-serif;font-weight:400;color:#1E1E1C;background:#FFFFFF\">\n\n<div style=\"width:1120px;margin:0 auto;display:flex;align-items:flex-end;justify-content:space-between\">\n<div>\n<span style=\"font-size:13px;background:#FFF88D;padding:6px 14px;border-radius:999px\">How it Works</span>\n<h2 style=\"margin:20px 0 0;font-weight:300;font-size:48px;line-height:1.06;letter-spacing:-0.03em\">How to get ED<br>treatment online</h2>\n</div>\n<a class=\"hw-cta\" href=\"https://motivated.com/evaluation/ed-drive?p=1\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 36px;border-radius:999px;background:#1E1E1C;color:#FFFFFF;text-decoration:none;font-size:16px\">Get started <span class=\"hw-arr\" style=\"display:inline-block\">→</span></a>\n</div>\n\n\n<div style=\"margin-top:40px\">\n<div class=\"hw-track\" style=\"{{trackStyle}}\">\n<sc-for list=\"{{cards}}\" as=\"c\" hint-placeholder-count=\"3\">\n<div class=\"{{c.cls}}\" onClick=\"{{c.go}}\">\n<img src=\"{{c.img}}\" alt=\"{{c.alt}}\" style=\"{{c.pos}}\">\n<div style=\"position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(180deg,rgba(30,30,28,0),rgba(30,30,28,.6))\"></div>\n<div class=\"hw-veil\"></div>\n<div class=\"hw-txt\">\n<div style=\"font-size:28px;letter-spacing:-0.01em\">{{c.title}}</div>\n<p style=\"margin:8px 0 0;max-width:440px;font-size:15px;line-height:1.45;opacity:.9\">{{c.desc}}</p>\n</div>\n</div>\n</sc-for>\n</div>\n</div>\n\n<div style=\"margin-top:32px;display:flex;justify-content:center\">\n<div class=\"hw-tabs\" ref=\"{{tabsRef}}\">\n<div class=\"hw-ind\" ref=\"{{indRef}}\"></div>\n<sc-for list=\"{{cards}}\" as=\"c\" hint-placeholder-count=\"3\">\n<button class=\"{{c.tabCls}}\" onClick=\"{{c.go}}\">{{c.title}}</button>\n</sc-for>\n</div>\n</div>\n</div>",C:(function(DCLogic){
+class Component extends DCLogic {
+  constructor(p){
+    super(p);
+    this.state = { i: 1, tick: 0 };
+    this.paused = false;
+    // copy word for word from motivated.com/lp/get-hard-plus-drive-1 ("How it Works")
+    this.steps = [
+      { title:'Take our 2-minute quiz', desc:'Answer a few simple questions about your health history and what you’re experiencing.', img:'a/9aa6ba720baad646a19509f2adb0c2e4.jpg', alt:'Member answering the quiz on his phone', pos:'45% 50%' },
+      { title:'Get prescribed online', desc:'A US-licensed medical doctor will review your answers and prescribe the right medication for you within 2 hours.', img:'a/a66b1a469b696ba8c7187b1aa62c84d4.jpg', alt:'Member at home on a laptop', pos:'60% 45%' },
+      { title:'Free 2-day shipping', desc:'Your ED medication is delivered quickly and discreetly to your doorstep if prescribed.', img:'a/8cec37c74052a37ae04263311fa6fcb0.jpg', alt:'A Motivated box handed over at the door', pos:'48% 50%' }
+    ];
+    this.gos = this.steps.map((_, i) => () => this.go(i));
+    this.go = (i) => this.setState({ i, tick: this.state.tick + 1 });
+    this.pause = () => { this.paused = true; };
+    this.resume = () => { this.paused = false; };
+    this.tabsRef = (el) => { this.tabs = el; };
+    this.indRef = (el) => { this.ind = el; };
+  }
+  componentDidMount(){
+    this.place();
+    setTimeout(() => this.place(), 300);   // again once the font has loaded
+  }
+  componentDidUpdate(){ this.place(); }
+  componentWillUnmount(){ clearInterval(this.timer); }
+  // slide the black pill under the active tab
+  place(){
+    if (!this.tabs || !this.ind) return;
+    const b = this.tabs.querySelectorAll('.hw-tab')[this.state.i];
+    if (!b) return;
+    this.ind.style.left = b.offsetLeft + 'px';
+    this.ind.style.width = b.offsetWidth + 'px';
+  }
+  renderVals() {
+    const { i, tick } = this.state;
+    const W = 760, G = 16;
+    const x = 720 - (i * (W + G) + W / 2);
+    return {
+      pause: this.pause, resume: this.resume, tabsRef: this.tabsRef, indRef: this.indRef,
+      trackStyle: 'transform:translate3d(' + x + 'px,0,0)',
+      runA: tick % 2 === 0, runB: tick % 2 === 1,
+      cards: this.steps.map((s, n) => ({
+        ...s, go: this.gos[n],
+        cls: 'hw-card' + (n === i ? ' act' : ''),
+        tabCls: 'hw-tab' + (n === i ? ' act' : ''),
+        pos: 'object-position:' + s.pos
+      }))
+    };
+  }
+}
+
+return Component;})(DCLogic)};
+DC["Works"]={tpl:"<div ref=\"{{rootRef}}\" onMouseEnter=\"{{revealAll}}\" style=\"width:1440px;height:620px;box-sizing:border-box;padding:96px 180px 0;font-family:'Modern Gothic',system-ui,sans-serif;font-weight:400;color:#1E1E1C;background:#FFFFFF\">\n<span style=\"font-size:13px;background:#FFF88D;padding:6px 14px;border-radius:999px\">How it Works</span>\n<h2 style=\"margin:20px 0 0;font-weight:300;font-size:48px;line-height:1.06;letter-spacing:-0.03em\">How Motivated Hard+® Drive works?</h2>\n\n<div style=\"margin-top:64px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px\">\n<sc-for list=\"{{cols}}\" as=\"c\" hint-placeholder-count=\"3\">\n<div class=\"wk-col\" style=\"{{c.delay}}\">\n<div class=\"wk-line\"><i></i></div>\n<div style=\"font-size:24px;letter-spacing:-0.01em\">{{c.title}}</div>\n<p style=\"margin:16px 0 0;font-size:15px;line-height:1.5;color:#494947\">{{c.desc}}</p>\n</div>\n</sc-for>\n</div>\n\n<a class=\"wk-cta\" href=\"https://motivated.com/evaluation/ed-drive?p=1\" target=\"_blank\" rel=\"noopener\" style=\"margin-top:56px;display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 36px;border-radius:999px;background:#1E1E1C;color:#FFFFFF;text-decoration:none;font-size:16px\">Get started <span class=\"wk-arr\" style=\"display:inline-block\">→</span></a>\n</div>",C:(function(DCLogic){
+class Component extends DCLogic {
+  constructor(p){
+    super(p);
+    this.rootRef = (el) => { this.root = el; };
+    this.revealAll = () => { (this.items || []).forEach(r => r.classList.remove('wk-pre')); };
+  }
+  componentDidMount(){
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.items = this.root ? Array.from(this.root.querySelectorAll('.wk-col')) : [];
+    if (!reduce && 'IntersectionObserver' in window && this.items.length) {
+      this.items.forEach(r => r.classList.add('wk-pre'));
+      this.io = new IntersectionObserver((es) => {
+        es.forEach(x => { if (x.isIntersecting) { x.target.classList.remove('wk-pre'); this.io.unobserve(x.target); } });
+      }, { threshold: 0.4 });
+      this.items.forEach(r => this.io.observe(r));
+    }
+  }
+  componentWillUnmount(){ if (this.io) this.io.disconnect(); }
+  renderVals() {
+    // copy word for word from motivated.com/lp/get-hard-plus-drive-1 ("How Motivated Hard+® Drive works?")
+    const cols = [
+      { title:'Dual-action performance', desc:'Sildenafil and tadalafil are PDE5 inhibitors that increase blood flow to the penis. Together, they can help you get hard in about 15 minutes and stay ready for up to 36 hours.' },
+      { title:'Arousal & desire', desc:'PT-141 targets pathways in the brain involved in sexual arousal and desire, while oxytocin is associated with bonding and connection.' },
+      { title:'Fast-acting delivery', desc:'Fast dissolve chew that uses sublingual absorption for faster entry into the bloodstream. Allowing you to be ready when you need it.' }
+    ];
+    return {
+      rootRef: this.rootRef, revealAll: this.revealAll,
+      cols: cols.map((c, i) => ({ ...c, delay: 'transition-delay:' + (i * 0.12) + 's' }))
+    };
+  }
+}
+
+return Component;})(DCLogic)};
+DC["Mobile"]={tpl:"<div class=\"mb\" ref=\"{{rootRef}}\">\n\n\n<div style=\"height:40px;background:#FFF88D;display:flex;align-items:center;justify-content:center;font-size:12px\">Free online assessment · Free 2-day discreet delivery</div>\n<div style=\"height:56px;display:flex;align-items:center;justify-content:space-between;padding:0 20px\">\n<div style=\"font-weight:700;font-style:italic;font-size:22px;letter-spacing:-0.04em\">motivated.</div>\n<a href=\"#\" style=\"text-decoration:none;font-size:13px;padding:6px 14px;border:1px solid #1E1E1C;border-radius:999px\">Sign in</a>\n</div>\n\n\n<div style=\"margin:0 8px;border-radius:28px;background:linear-gradient(180deg,#F7F7F7 0%,#F7F7F7 40%,#E4EFF9 75%,#C9E2F7 100%);padding:36px 20px 28px;text-align:center\">\n<span class=\"mb-tag\">Motivated Hard+® Drive</span>\n<h1 style=\"margin:16px 0 0;font-weight:300;font-size:38px;line-height:1.05;letter-spacing:-0.03em\">Powerful 4-in-1 chew for your best sex ever.</h1>\n<p style=\"margin:12px 0 0;font-weight:300;font-size:17px;line-height:1.35;color:#757573\">Get hard in about 15 minutes, last longer, and target arousal and desire in the brain.</p>\n<div style=\"position:relative;height:200px;margin-top:16px\">\n<div style=\"position:absolute;left:50%;bottom:8px;width:140px;height:18px;margin-left:-70px;border-radius:50%;background:radial-gradient(closest-side,rgba(30,30,28,.2),rgba(30,30,28,0))\"></div>\n<img class=\"mb-float\" src=\"a/1b03a25a5aa3b90eff449d9aec1f16b4.png\" alt=\"Motivated Hard+ Drive chew\" style=\"position:absolute;left:50%;top:10px;width:150px;margin-left:-75px\">\n</div>\n<div style=\"display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;font-size:12px\">\n<b style=\"font-weight:500\">Excellent</b>\n<span class=\"mb-stars\"><sc-for list=\"{{five}}\" as=\"s\" hint-placeholder-count=\"5\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect width=\"24\" height=\"24\" fill=\"#00B67A\"></rect><path d=\"M12 4l2.4 5.2 5.6.5-4.2 3.8 1.3 5.5L12 16.2 6.9 19l1.3-5.5L4 9.7l5.6-.5z\" fill=\"#fff\"></path></svg></sc-for></span>\n<span style=\"color:#757573\">Rated 4.9/5 based on 14K+ reviews</span>\n</div>\n<a class=\"mb-btn\" href=\"#mb-start\" style=\"margin-top:20px\">Get started</a>\n</div>\n\n\n<div id=\"mb-start\" class=\"mb-sec\" style=\"text-align:center\">\n<span class=\"mb-tag\">Free online assessment</span>\n<div style=\"display:flex;align-items:center;gap:6px;margin:18px 0 0\">\n<sc-for list=\"{{segs}}\" as=\"g\" hint-placeholder-count=\"3\"><span style=\"flex:1;height:3px;border-radius:3px;background:#E6E6E6;overflow:hidden\"><span style=\"{{g.fill}}\"></span></span></sc-for>\n<span style=\"font-size:12px;color:#757573;margin-left:4px;min-width:34px;text-align:right\">{{counter}}</span>\n</div>\n<div style=\"min-height:340px\">\n<sc-for list=\"{{views}}\" as=\"v\" hint-placeholder-count=\"1\">\n<sc-if value=\"{{v.show}}\" hint-placeholder-val=\"{{ true }}\">\n<div class=\"mb-qin\">\n<div style=\"margin-top:22px;font-weight:300;font-size:28px;line-height:1.12;letter-spacing:-0.02em\">{{v.title}}</div>\n<div style=\"margin-top:22px;display:flex;flex-direction:column;gap:10px;text-align:left\">\n<sc-for list=\"{{v.answers}}\" as=\"c\" hint-placeholder-count=\"3\">\n<div class=\"{{c.cls}}\" onClick=\"{{c.pick}}\"><span>{{c.label}}</span><span class=\"ck\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 12 12\" aria-hidden=\"true\"><path d=\"M2.5 6.2l2.3 2.3 4.7-5\" stroke=\"#1E1E1C\" stroke-width=\"1.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span></div>\n</sc-for>\n</div>\n<div style=\"margin-top:18px;display:flex;justify-content:center;gap:20px;font-size:13px\">\n<sc-if value=\"{{v.canBack}}\" hint-placeholder-val=\"{{ false }}\"><button onClick=\"{{back}}\" style=\"background:none;border:0;padding:0;font:inherit;color:#757573;cursor:pointer\">← Back</button></sc-if>\n<a href=\"https://motivated.com/evaluation/ed-drive?p=1\" target=\"_blank\" rel=\"noopener\" style=\"text-underline-offset:3px\">Skip and start online visit</a>\n</div>\n</div>\n</sc-if>\n</sc-for>\n<sc-if value=\"{{done}}\" hint-placeholder-val=\"{{ false }}\">\n<div class=\"mb-qin\">\n<div style=\"margin-top:24px;font-weight:300;font-size:32px;line-height:1.1;letter-spacing:-0.02em\">Good news!<br>You’ve got options.</div>\n<div style=\"margin-top:22px;display:flex;flex-direction:column;gap:10px;align-items:stretch\">\n<sc-for list=\"{{perks}}\" as=\"p\" hint-placeholder-count=\"3\">\n<div class=\"mb-qin\" style=\"{{p.delay}}\"><div style=\"display:flex;align-items:center;gap:12px;height:50px;padding:0 18px 0 12px;border-radius:999px;background:#F7F7F7;font-size:15px;font-weight:300;text-align:left\"><span style=\"flex:none;width:26px;height:26px;border-radius:999px;background:#FFF88D;display:flex;align-items:center;justify-content:center\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#1E1E1C\" stroke-width=\"3\" aria-hidden=\"true\"><path d=\"M5 12l5 5 9-10\"></path></svg></span>{{p.text}}</div></div>\n</sc-for>\n</div>\n<a class=\"mb-btn mb-qin\" href=\"https://motivated.com/evaluation/ed-drive?p=1\" target=\"_blank\" rel=\"noopener\" style=\"margin-top:24px;animation-delay:.5s\">Find my treatment →</a>\n</div>\n</sc-if>\n</div>\n</div>\n\n\n<div class=\"mb-sec\" style=\"margin-top:56px;padding-top:48px;padding-bottom:40px;background:linear-gradient(90deg,#FFFFFF 0%,rgba(255,255,255,0) 8%,rgba(255,255,255,0) 92%,#FFFFFF 100%),linear-gradient(180deg,#FFFFFF 0%,#F7F7F7 12%,#F7F7F7 85%,#FFFFFF 100%)\">\n<span class=\"mb-tag\">Rated 4.9 from 14,000+ reviews</span>\n<h2 class=\"mb-h2\">Trusted by millions, personalized to you.</h2>\n<div class=\"mb-rail\" style=\"margin-top:24px\">\n<sc-for list=\"{{products}}\" as=\"p\" hint-placeholder-count=\"5\">\n<div style=\"{{p.card}}\">\n<div style=\"height:170px;display:flex;align-items:center;justify-content:center\"><img src=\"{{p.img}}\" alt=\"{{p.name}}\" style=\"{{p.imgStyle}}\"></div>\n<div style=\"display:flex;gap:4px;margin-top:6px\">\n<sc-if value=\"{{p.popular}}\" hint-placeholder-val=\"{{ false }}\"><span style=\"font-size:11px;background:#FFF88D;padding:3px 9px;border-radius:999px\">Most Popular</span></sc-if>\n<span style=\"font-size:11px;border:1px solid rgba(30,30,28,.25);padding:2px 8px;border-radius:999px\">Rx</span>\n</div>\n<div style=\"margin-top:10px;font-size:17px;letter-spacing:-0.01em\">{{p.name}}</div>\n<div style=\"margin-top:6px;min-height:52px;font-size:13px;line-height:1.35;color:#494947\">{{p.desc}}</div>\n<a class=\"mb-btn\" href=\"https://motivated.com/evaluation/ed-drive?p=1\" target=\"_blank\" rel=\"noopener\" style=\"margin-top:14px;height:42px;font-size:14px\">Choose →</a>\n</div>\n</sc-for>\n</div>\n<p class=\"mb-fine\" style=\"margin:20px 0 0\">The featured products include compounded drugs. The FDA does not approve or evaluate compounded drugs for safety, effectiveness, or quality. Only available if prescribed after an online consultation with a healthcare provider. Results may vary.</p>\n</div>\n\n\n<div style=\"margin:8px 8px 0;border-radius:28px;background:linear-gradient(180deg,#C9E2F7 0%,#E4EFF9 55%,#F7F7F7 100%);padding:40px 20px 28px\">\n<span class=\"mb-tag\">Get to know</span>\n<h2 class=\"mb-h2\">Motivated Hard+® Drive</h2>\n<div style=\"position:relative;height:280px;margin-top:8px\">\n<img src=\"a/52f0047141864c2cef6196983ea2b772.png\" alt=\"Motivated Hard+ Drive bottle\" style=\"position:absolute;left:50%;top:40px;width:110px;margin-left:-40px;transform:rotate(-20deg)\">\n<img class=\"mb-float\" src=\"a/165e91a67057a9c1d70854b7defdd421.png\" alt=\"\" style=\"position:absolute;left:92px;top:28px;width:34px\">\n<img class=\"mb-float\" src=\"a/1b03a25a5aa3b90eff449d9aec1f16b4.png\" alt=\"\" style=\"position:absolute;left:70px;top:96px;width:30px;animation-delay:-2s\">\n<img class=\"mb-float\" src=\"a/1b03a25a5aa3b90eff449d9aec1f16b4.png\" alt=\"\" style=\"position:absolute;left:150px;top:6px;width:24px;animation-delay:-4s\">\n</div>\n<div style=\"display:flex;flex-direction:column;gap:14px\">\n<sc-for list=\"{{benefits}}\" as=\"b\" hint-placeholder-count=\"4\">\n<div style=\"display:flex;align-items:center;gap:12px\">\n<span style=\"flex:none;width:26px;height:26px;border-radius:50%;background:#1E1E1C;display:flex;align-items:center;justify-content:center\"><svg width=\"11\" height=\"11\" viewBox=\"0 0 12 12\" aria-hidden=\"true\"><path d=\"M2.5 6.2l2.3 2.3 4.7-5\" stroke=\"#FFF88D\" stroke-width=\"1.8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span>\n<span style=\"font-size:15px;line-height:1.3\">{{b.lead}}<span style=\"font-weight:500\">{{b.ing}}</span></span>\n</div>\n</sc-for>\n</div>\n<a class=\"mb-btn\" href=\"https://motivated.com/evaluation/ed-drive?p=1\" target=\"_blank\" rel=\"noopener\" style=\"margin-top:28px\">Get started →</a>\n<div style=\"text-align:center;margin-top:12px\"><a href=\"#\" style=\"font-size:13px;color:#757573;text-underline-offset:3px\">Important safety information</a></div>\n<p class=\"mb-fine\" style=\"margin:20px 0 0\">Motivated Hard+® Drive is a compounded drug. The FDA does not approve or evaluate compounded drugs for safety, effectiveness, or quality. Only available if prescribed after an online consultation with a healthcare provider. Results may vary.</p>\n</div>\n\n\n<div style=\"padding:28px 0 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)\">\n<div class=\"mb-logos\">\n<sc-for list=\"{{logos2}}\" as=\"l\" hint-placeholder-count=\"12\"><img src=\"{{l.src}}\" alt=\"{{l.alt}}\"></sc-for>\n</div>\n</div>\n<div style=\"padding:28px 20px 0;text-align:center\">\n<span class=\"mb-tag\">In the news</span>\n<p style=\"margin:16px 0 0;min-height:84px;font-weight:300;font-size:24px;line-height:1.18;letter-spacing:-0.02em\">{{quote}}</p>\n<div style=\"display:flex;gap:6px;justify-content:center;margin-top:8px\">\n<sc-for list=\"{{dots}}\" as=\"d\" hint-placeholder-count=\"4\"><button class=\"mb-dot\" onClick=\"{{d.go}}\" aria-label=\"{{d.label}}\" style=\"{{d.style}}\"></button></sc-for>\n</div>\n</div>\n\n\n<div class=\"mb-sec\">\n<span class=\"mb-tag\">Motivated member</span>\n<div class=\"mb-rail\" style=\"margin-top:20px\">\n<sc-for list=\"{{videos}}\" as=\"v\" hint-placeholder-count=\"4\">\n<a href=\"https://motivated.com/\" target=\"_blank\" rel=\"noopener\" style=\"position:relative;display:block;width:250px;height:430px;border-radius:20px;overflow:hidden;background:#1E1E1C;text-decoration:none\">\n<img src=\"{{v.poster}}\" alt=\"{{v.name}}\" style=\"position:absolute;inset:0;width:100%;height:100%;object-fit:cover\">\n<div style=\"position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(180deg,rgba(30,30,28,0),rgba(30,30,28,.7))\"></div>\n<div style=\"position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgba(255,255,255,.25);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M7 4.5v15l13-7.5z\" fill=\"#fff\"></path></svg></div>\n<div style=\"position:absolute;left:16px;bottom:16px;color:#FFFFFF\"><div style=\"font-size:20px\">{{v.name}}</div><div style=\"margin-top:2px;font-size:11px;opacity:.75\">Motivated member</div></div>\n</a>\n</sc-for>\n</div>\n<p class=\"mb-fine\" style=\"margin:16px 0 0\">*Motivated members featured in the videos received free product and/or compensation for their testimonials.</p>\n</div>\n\n\n<div class=\"mb-sec\" style=\"text-align:center\">\n<span class=\"mb-tag\">Real people, real results</span>\n<h2 class=\"mb-h2\">Don’t just take our word for it.</h2>\n<div style=\"margin-top:16px;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap\">\n<b style=\"font-weight:500;font-size:17px\">Excellent</b>\n<span class=\"mb-stars\"><sc-for list=\"{{five}}\" as=\"s\" hint-placeholder-count=\"5\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect width=\"24\" height=\"24\" fill=\"#00B67A\"></rect><path d=\"M12 4l2.4 5.2 5.6.5-4.2 3.8 1.3 5.5L12 16.2 6.9 19l1.3-5.5L4 9.7l5.6-.5z\" fill=\"#fff\"></path></svg></sc-for></span>\n<span style=\"font-size:13px;color:#494947\">Rated <b style=\"font-weight:500;color:#1E1E1C\">4.9/5</b> based on <b style=\"font-weight:500;color:#1E1E1C\">14K+ reviews</b></span>\n</div>\n<div class=\"mb-rail\" style=\"margin-top:20px\">\n<sc-for list=\"{{reviews}}\" as=\"r\" hint-placeholder-count=\"6\">\n<div style=\"width:300px;height:210px;border-radius:20px;background:#F7F7F7;padding:20px;box-sizing:border-box;display:flex;flex-direction:column;text-align:left\">\n<div style=\"display:flex;align-items:center;justify-content:space-between\">\n<span class=\"mb-stars\"><sc-for list=\"{{five}}\" as=\"s\" hint-placeholder-count=\"5\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect width=\"24\" height=\"24\" fill=\"#00B67A\"></rect><path d=\"M12 4l2.4 5.2 5.6.5-4.2 3.8 1.3 5.5L12 16.2 6.9 19l1.3-5.5L4 9.7l5.6-.5z\" fill=\"#fff\"></path></svg></sc-for></span>\n<span style=\"font-weight:500;font-size:11px\">Trustpilot</span>\n</div>\n<p style=\"margin:16px 0 0;font-size:14px;line-height:1.4;white-space:pre-line\">{{r.text}}</p>\n<div style=\"margin-top:auto;font-size:11px;color:#757573\">Motivated verified member</div>\n</div>\n</sc-for>\n</div>\n<p class=\"mb-fine\" style=\"margin:16px 0 0\">Trustpilot reviews were not incentivized. Individual experiences and results may vary.</p>\n</div>\n\n\n<div class=\"mb-sec\">\n<span class=\"mb-tag\">How it Works</span>\n<h2 class=\"mb-h2\">How to get ED treatment online</h2>\n<div class=\"mb-rail\" style=\"margin-top:20px\">\n<sc-for list=\"{{steps}}\" as=\"s\" hint-placeholder-count=\"3\">\n<div style=\"position:relative;width:330px;height:420px;border-radius:20px;overflow:hidden;background:#E6E6E6\">\n<img src=\"{{s.img}}\" alt=\"{{s.alt}}\" style=\"{{s.imgStyle}}\">\n<div style=\"position:absolute;inset:auto 0 0 0;height:60%;background:linear-gradient(180deg,rgba(30,30,28,0),rgba(30,30,28,.7))\"></div>\n<div style=\"position:absolute;left:20px;right:20px;bottom:20px;color:#FFFFFF\">\n<div style=\"width:28px;height:28px;border-radius:50%;background:#FFF88D;color:#1E1E1C;display:flex;align-items:center;justify-content:center;font-size:13px\">{{s.n}}</div>\n<div style=\"margin-top:12px;font-size:24px;letter-spacing:-0.01em\">{{s.title}}</div>\n<p style=\"margin:6px 0 0;font-size:14px;line-height:1.45;opacity:.9\">{{s.desc}}</p>\n</div>\n</div>\n</sc-for>\n</div>\n</div>\n\n\n<div class=\"mb-sec\" style=\"padding-bottom:56px\">\n<span class=\"mb-tag\">How it Works</span>\n<h2 class=\"mb-h2\">How Motivated Hard+® Drive works?</h2>\n<div style=\"margin-top:28px;display:flex;flex-direction:column;gap:28px\">\n<sc-for list=\"{{works}}\" as=\"w\" hint-placeholder-count=\"3\">\n<div style=\"position:relative;padding-top:20px;border-top:1px solid #E6E6E6\">\n<span style=\"position:absolute;left:0;top:-2px;width:40px;height:3px;border-radius:3px;background:#1E1E1C\"></span>\n<div style=\"font-size:21px;letter-spacing:-0.01em\">{{w.title}}</div>\n<p style=\"margin:10px 0 0;font-size:15px;line-height:1.5;color:#494947\">{{w.desc}}</p>\n</div>\n</sc-for>\n</div>\n<a class=\"mb-btn\" href=\"https://motivated.com/evaluation/ed-drive?p=1\" target=\"_blank\" rel=\"noopener\" style=\"margin-top:36px\">Get started →</a>\n</div>\n\n</div>",C:(function(DCLogic){
+class Component extends DCLogic {
+  constructor(p){
+    super(p);
+    this.state = { step: 0, picked: -1, answers: [], q: 0 };
+    this.back = () => { const s = this.state; this.setState({ step: Math.max(0, s.step - 1), picked: -1, answers: s.answers.slice(0, -1) }); };
+    this.rootRef = (el) => { this.root = el; };
+    this.quotes = [
+      '“The easiest and quickest solution for ED, period.”',
+      '“The fastest ED service we’ve come across.”',
+      '“The most affordable ED service online.”',
+      '“The future of ED treatment—fast, discreet, and delivered to you.”'
+    ];
+    this.gos = this.quotes.map((_, i) => () => this.setState({ q: i }));
+  }
+  componentWillUnmount(){ clearTimeout(this.timer); }
+  renderVals() {
+    // all copy word for word from motivated.com and motivated.com/lp/get-hard-plus-drive-1
+    const { step, picked, answers, q } = this.state;
+    // quiz copy word for word from motivated.com/lp/get-hard-plus-drive-1
+    const qs = [
+      { title:'How do you want to improve your sex life?', answers:['Stronger erections','Last longer','All of the above'] },
+      { title:'How quickly do you want to get hard when the mood is right?', answers:['As soon as possible','I don’t mind waiting'] },
+      { title:'Do you want to skip office visits and do it 100% online?', answers:['Yes','Doesn’t matter'] }
+    ];
+    const done = step >= qs.length;
+    const pickFn = (i, label) => () => {
+      if (this.state.picked !== -1) return;
+      this.setState({ picked: i });
+      this.timer = setTimeout(() => { const s = this.state; this.setState({ step: s.step + 1, picked: -1, answers: s.answers.concat(label) }); }, 420);
+    };
+    const filled = done ? 3 : step + (picked !== -1 ? 1 : 0);
+    const tint = ['#DCEBFA','#F7F3CC','#DDF3F6','#DCE5F7','#FBEFC8'];
+    const products = [
+      { name:'Motivated Hard+® Drive', desc:'Fast-acting 4-in-1 chew for stronger erections that also targets arousal.', img:'a/77870916bd4d2687fd3921bf5d547ac5.png', w:130, popular:true },
+      { name:'Motivated Hard+® Energy', desc:'Fast-acting chew with Sildenafil, Tadalafil, and energy support.', img:'a/49482db2ea2dfcedf5cc9789ec060425.png', w:130, popular:false },
+      { name:'Motivated Hard+® Control', desc:'A 3-in-1 chew designed for stronger erections and to help delay ejaculation.', img:'a/419b26ec52dc8b54d4d333dffb35fc3b.png', w:130, popular:false },
+      { name:'Generic Viagra®', desc:'Contains the active ingredient in Viagra® to get hard for less.', img:'a/6782fc106e79ee90d15e1b59cad28dd3.png', w:90, popular:false },
+      { name:'Generic Cialis®', desc:'Contains the active ingredient in Cialis® to last longer for less.', img:'a/c9e5b781d5178c29f134b780f06bfade.png', w:96, popular:false }
+    ];
+    const logos = [
+      ['a/dd38ce92d4701115aecf92e53182b0de.png','LA Weekly'], ['a/bf26206641446587297387e00decba99.png','The Washington Times'], ['a/ced4ede8533dcd5c2737162813d57046.png','USA Today'],
+      ['a/61c72e74211eb998148f26ea8c807070.png','Miami Herald'], ['a/2af6a9258b8f82e1fe7f89056de002e1.png','Benzinga'], ['a/ef4d64681b9f85013195c8ed35c8af9c.png','Forbes']
+    ];
+    return {
+      rootRef: this.rootRef,
+      five: [1,2,3,4,5],
+      done, back: this.back,
+      counter: done ? 'Done' : (step + 1) + ' of 3',
+      segs: [0,1,2].map(i => ({ fill: 'display:block;height:100%;background:#1E1E1C;transition:width .5s cubic-bezier(.2,.7,.2,1);width:' + (i < filled ? '100%' : '0%') })),
+      views: qs.map((qq, qi) => ({ show: !done && qi === step, title: qq.title, canBack: qi > 0,
+        answers: qq.answers.map((label, i) => ({ label, pick: pickFn(i, label), cls: 'mb-chip' + (qi === step && picked === i ? ' sel' : '') })) })),
+      perks: ['Free online assessment','Prescribed by licensed doctors','Free 2-day discreet delivery to you'].map((text, i) => ({ text, delay: 'animation-delay:' + (0.12 + i * 0.12) + 's' })),
+      products: products.map((p, i) => ({ ...p,
+        card: 'width:240px;border-radius:20px;padding:14px 16px 16px;box-sizing:border-box;background:linear-gradient(180deg,#FFFFFF 0%,#FFFFFF 30%,' + tint[i] + ' 100%)',
+        imgStyle: 'display:block;width:' + p.w + 'px' })),
+      benefits: [
+        ['Get hard in about 15 minutes with ', 'Sildenafil'], ['Stay ready for up to 36 hours with ', 'Tadalafil'],
+        ['Targets arousal in the brain with ', 'PT-141'], ['Intimacy & connection with ', 'Oxytocin']
+      ].map(([lead, ing]) => ({ lead, ing })),
+      logos2: logos.concat(logos).map(([src, alt]) => ({ src, alt })),
+      quote: this.quotes[q],
+      dots: this.quotes.map((_, n) => ({ go: this.gos[n], label: 'Quote ' + (n + 1), style: 'width:' + (n === q ? 22 : 6) + 'px;background:' + (n === q ? '#1E1E1C' : '#C6C6C5') })),
+      videos: [
+        ['Alexander M','a/91b1b104f0d8626dac49f85614dd3b68.jpg'], ['Andy P','a/9f8006afc563fee347a1922afdf97fe4.jpg'],
+        ['Daniel J','a/d605ad9a0db0f3ce324281ad96ad6194.jpg'], ['Nicolas A.','a/ced80cc5c053311a06ef96caf3e56bfe.jpg']
+      ].map(([name, poster]) => ({ name, poster })),
+      reviews: [
+        'This product is amazing.\nI tried it for the first time and can tell you, it’s everything they say it would be!',
+        'The experience was very easy and the information provided was very educational. I look forward to having the experience I had years ago.\nYour product is very good. THANKS',
+        'All I can say is that it works.\nCan\'t be happier & neither can the wife.',
+        'Motivated is helping men like myself find renewed confidence, and the ability to rise to the occasion.\nThey have a very user friendly process that is easy to use and get started.',
+        'Fast & easy. Clear and well explained.\nI feel safe and comfortable knowing that a real physician will review my case. Great job Motivated! Highly recommended!',
+        'The best product I’ve ever tried.\nLonger lasting and more intense experience.'
+      ].map(text => ({ text })),
+      steps: [
+        { n:'1', title:'Take our 2-minute quiz', desc:'Answer a few simple questions about your health history and what you’re experiencing.', img:'a/9aa6ba720baad646a19509f2adb0c2e4.jpg', alt:'Member answering the quiz on his phone', pos:'40% 50%' },
+        { n:'2', title:'Get prescribed online', desc:'A US-licensed medical doctor will review your answers and prescribe the right medication for you within 2 hours.', img:'a/a66b1a469b696ba8c7187b1aa62c84d4.jpg', alt:'Member at home on a laptop', pos:'68% 40%' },
+        { n:'3', title:'Free 2-day shipping', desc:'Your ED medication is delivered quickly and discreetly to your doorstep if prescribed.', img:'a/8cec37c74052a37ae04263311fa6fcb0.jpg', alt:'A Motivated box handed over at the door', pos:'47% 50%' }
+      ].map(s => ({ ...s, imgStyle: 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:' + s.pos })),
+      works: [
+        { title:'Dual-action performance', desc:'Sildenafil and tadalafil are PDE5 inhibitors that increase blood flow to the penis. Together, they can help you get hard in about 15 minutes and stay ready for up to 36 hours.' },
+        { title:'Arousal & desire', desc:'PT-141 targets pathways in the brain involved in sexual arousal and desire, while oxytocin is associated with bonding and connection.' },
+        { title:'Fast-acting delivery', desc:'Fast dissolve chew that uses sublingual absorption for faster entry into the bloodstream. Allowing you to be ready when you need it.' }
+      ]
+    };
+  }
+}
+
+return Component;})(DCLogic)};
+boot();
+</script>
+</body>
+</html>
