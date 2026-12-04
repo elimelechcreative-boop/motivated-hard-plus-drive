@@ -302,7 +302,7 @@ function dcMorph(a,b){
  if(a.nodeType!==1)return;
  // entrance views replay their animation when their content changes
  if(/(qs|mb)-qin/.test(a.getAttribute('class')||'')&&a.textContent!==b.textContent){a.replaceWith(b);return;}
- for(var i=a.attributes.length-1;i>=0;i--){var n=a.attributes[i].name;if(!b.hasAttribute(n)&&!/^data-ev|^data-ref/.test(n))a.removeAttribute(n);}
+ for(var i=a.attributes.length-1;i>=0;i--){var n=a.attributes[i].name;if(!b.hasAttribute(n)&&!/^data-ev|^data-ref|^style$/.test(n))a.removeAttribute(n);}
  for(var j=0;j<b.attributes.length;j++){var at=b.attributes[j];
   if(at.name==='class'){var keep=(a.getAttribute('class')||'').split(/\s+/).filter(function(c){return DC_KEEP.test(c)&&(' '+at.value+' ').indexOf(' '+c+' ')<0;});var v=at.value+(keep.length?' '+keep.join(' '):'');if(a.getAttribute('class')!==v)a.setAttribute('class',v);}
   else if(/^data-ev|^data-ref/.test(at.name)){a.setAttribute(at.name,at.value);}
